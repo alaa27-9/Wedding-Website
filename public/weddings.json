@@ -1,0 +1,504 @@
+[
+  {
+    "id": 1,
+    "image": "weddings/wedding1.jpg",
+    "title": "A Candlelit Wedding Celebration",
+    "style": "Classic",
+    "description": "An elegant candlelit wedding in a historic Boston hotel.",
+    "location": "Boston, MA, USA",
+    "date": "August 7, 2026",
+    "venue": "Fairmont Copley Plaza",
+    "theme": "Classic Candlelit Elegance",
+    "story": "Caitlyn and Mikey celebrated their wedding at the Fairmont Copley Plaza in Boston. Their celebration featured an elegant candlelit dinner in the historic Oval Room, live music and a lively dance party with family and friends.",
+    "highlights": [
+      "Historic ballroom",
+      "Romantic candlelit dinner",
+      "Live music and dancing"
+    ]
+  },
+  {
+    "id": 2,
+    "image": "weddings/wedding2.jpg",
+    "title": "An Elegant Celebration in Tuscany",
+    "style": "Romantic",
+    "description": "A beautiful celebration surrounded by olive trees.",
+    "location": "Tuscany, Italy",
+    "date": "Not specified",
+    "venue": "Villa Belvedere",
+    "theme": "Romantic Italian Countryside",
+    "story": "This elegant wedding took place at Villa Belvedere in Tuscany. The natural beauty of the Italian countryside, olive trees and understated decorations created a peaceful and romantic atmosphere for the celebration.",
+    "highlights": [
+      "Beautiful olive trees",
+      "Tuscan countryside views",
+      "Natural and elegant decorations"
+    ]
+  },
+  {
+    "id": 5,
+    "image": "weddings/wedding5.jpg",
+    "title": "Princess Iman's Royal Wedding",
+    "style": "Garden",
+    "description": "An elegant royal wedding surrounded by beautiful gardens and floral decorations.",
+    "location": "Amman, Jordan",
+    "date": "March 12, 2023",
+    "venue": "Beit Al Urdun",
+    "theme": "Elegant Royal Garden",
+    "story": "Princess Iman bint Abdullah II married Jameel Alexander Thermiotis at Beit Al Urdun in Amman. The wedding was attended by members of the royal family and featured an elegant garden setting, beautiful floral decorations and traditional Jordanian hospitality.",
+    "highlights": [
+      "Elegant royal garden setting",
+      "Beautiful floral decorations",
+      "Traditional wedding ceremony",
+      "Classic and modest bridal style"
+    ]
+  },
+  {
+    "id": 3,
+    "image": "weddings/wedding3.jpg",
+    "title": "A Blue and White Wedding",
+    "style": "Classic",
+    "description": "A traditional wedding featuring elegant blue and white decorations.",
+    "location": "Macon, GA, USA",
+    "date": "June 13, 2026",
+    "venue": "St. Joseph's Church (Ceremony)",
+    "theme": "Blue and White Chinoiserie",
+    "story": "Taylor and Alex celebrated their wedding in Macon. Their ceremony took place at St. Joseph's Church, where Taylor's parents had also been married. The wedding decorations were inspired by the blue and white chinoiserie pieces in her grandmother's home.",
+    "highlights": [
+      "Blue and white decorations",
+      "Traditional church ceremony",
+      "Family-inspired wedding details"
+    ]
+  },
+  {
+    "id": 8,
+    "image": "weddings/wedding8.jpg",
+    "title": "A Modern Rooftop Wedding",
+    "style": "Modern",
+    "description": "A stylish rooftop celebration overlooking the Manhattan skyline.",
+    "location": "New York, USA",
+    "date": "Not specified",
+    "venue": "Tribeca Rooftop",
+    "theme": "Modern Urban Elegance",
+    "story": "Ashley and Andrew celebrated their wedding at Tribeca Rooftop in New York. Their wedding day included photographs in Central Park and a rooftop ceremony surrounded by the impressive Manhattan skyline.",
+    "highlights": [
+      "Manhattan skyline views",
+      "Modern rooftop setting",
+      "Elegant city photography"
+    ]
+  },
+  {
+    "id": 15,
+    "image": "weddings/wedding15.jpg",
+    "title": "A Golden Desert Wedding in Dubai",
+    "style": "Outdoor",
+    "description": "An elegant desert wedding surrounded by golden landscapes.",
+    "location": "Dubai, UAE",
+    "date": "Not specified",
+    "venue": "Bab Al Shams Desert Resort",
+    "theme": "Arabian Desert Elegance",
+    "story": "Adil and Amna hosted their Walima at Bab Al Shams Desert Resort in Dubai. Their celebration welcomed 300 guests and featured elegant floral arrangements, carefully planned decorations and entertainment in a beautiful desert setting.",
+    "highlights": [
+      "Natural desert landscapes",
+      "Elegant floral decorations",
+      "Traditional Walima celebration"
+    ]
+  },
+  {
+    "id": 6,
+    "image": "weddings/wedding6.jpg",
+    "title": "An Elegant French Chateau Wedding",
+    "style": "Classic",
+    "description": "A beautiful outdoor wedding featuring historic French architecture.",
+    "location": "France",
+    "date": "Not specified",
+    "venue": "Chateau de Pondres",
+    "theme": "Classic French Elegance",
+    "story": "Sophie and Will celebrated their wedding at Chateau de Pondres. Their outdoor ceremony featured white roses and hydrangeas against the historic stone facade of the chateau, creating a beautiful and elegant summer wedding setting.",
+    "highlights": [
+      "Historic French architecture",
+      "Elegant white floral arrangements",
+      "Outdoor wedding ceremony"
+    ]
+  },
+  {
+    "id": 4,
+    "image": "weddings/wedding4.jpg",
+    "title": "A Romantic Wedding on the Amalfi Coast",
+    "style": "Romantic",
+    "description": "An elegant destination wedding overlooking the Italian coastline.",
+    "location": "Ravello, Italy",
+    "date": "Not specified",
+    "theme": "Mediterranean Romance",
+    "story": "Sharon and Matthew travelled from England to celebrate their wedding in Ravello. Their wedding preparations took place at Palazzo Avino, overlooking the Amalfi Coast. The beautiful coastal scenery and historic Italian surroundings created a romantic setting.",
+    "highlights": [
+      "Beautiful coastal views",
+      "Historic Italian surroundings",
+      "Elegant outdoor photography"
+    ]
+  },
+  {
+    "id": 9,
+    "image": "weddings/wedding9.jpg",
+    "title": "A Rustic Countryside Celebration",
+    "style": "Rustic",
+    "description": "A charming countryside wedding featuring gardens and a historic barn.",
+    "location": "England, UK",
+    "date": "Not specified",
+    "venue": "Lyde Court",
+    "theme": "Rustic Countryside Charm",
+    "story": "Charlotte and Thomas celebrated their wedding at Lyde Court, a historic countryside barn venue. Their outdoor ceremony took place among beautiful gardens, combining traditional English wedding details with a relaxed rustic atmosphere.",
+    "highlights": [
+      "Historic countryside barn",
+      "Natural garden surroundings",
+      "Traditional rustic details"
+    ]
+  },
+  {
+    "id": 11,
+    "image": "weddings/wedding11.jpg",
+    "title": "A Wedding Celebrating Palestinian Heritage",
+    "style": "Classic",
+    "description": "A meaningful wedding celebrating Palestinian embroidery and cultural heritage.",
+    "location": "Manchester, UK",
+    "date": "Not specified",
+    "theme": "Traditional Palestinian Heritage",
+    "story": "Leena Sobeih and Tom celebrated their marriage with Palestinian cultural traditions. Leena wore an embroidered Palestinian thobe and veil during the Nikah ceremony. Traditional Palestinian tatreez played an important role in her wedding outfits.",
+    "highlights": [
+      "Traditional Palestinian embroidery",
+      "Cultural wedding attire",
+      "Palestinian wedding traditions"
+    ]
+  },
+  {
+    "id": 12,
+    "image": "weddings/wedding12.jpg",
+    "title": "A Floral Fairytale Wedding in Amman",
+    "style": "Garden",
+    "description": "An elegant garden-inspired wedding filled with soft pastel flowers.",
+    "location": "Amman, Jordan",
+    "date": "July 2026",
+    "venue": "The Ritz-Carlton, Amman",
+    "theme": "Romantic Floral Garden",
+    "story": "Fatima and Amro celebrated their wedding at The Ritz-Carlton in Amman after a traditional Palestinian henna celebration. Their outdoor terrace featured delicate floral arrangements, soft pastel decorations and elegant architectural details.",
+    "highlights": [
+      "Elegant outdoor terrace",
+      "Soft floral arrangements",
+      "Traditional cultural celebrations"
+    ]
+  },
+  {
+    "id": 7,
+    "image": "weddings/wedding7.jpg",
+    "title": "A Beautiful Wedding in Santorini",
+    "style": "Romantic",
+    "description": "An intimate wedding overlooking the beautiful waters of Santorini.",
+    "location": "Santorini, Greece",
+    "date": "Not specified",
+    "theme": "Greek Island Romance",
+    "story": "Nicole and Michael chose Santorini for their intimate destination wedding. Their ceremony overlooked the sea and featured white flowers, greenery and delicate decorative details. A romantic dinner completed their celebration.",
+    "highlights": [
+      "Beautiful sea views",
+      "White floral decorations",
+      "Intimate wedding atmosphere"
+    ]
+  },
+  {
+    "id": 14,
+    "image": "weddings/wedding14.jpg",
+    "title": "A Traditional Moroccan Wedding Celebration",
+    "style": "Classic",
+    "description": "A beautiful celebration combining Moroccan heritage and elegant fashion.",
+    "location": "Marrakech, Morocco",
+    "date": "Not specified",
+    "theme": "Traditional Moroccan Elegance",
+    "story": "Hanane El Moutii and Marc Ange celebrated their wedding in Marrakech near the Atlas Mountains. Hanane honored her Moroccan heritage by wearing traditional caftans, including a design inspired by her mother's wedding outfit.",
+    "highlights": [
+      "Traditional Moroccan caftans",
+      "Cultural bridal details",
+      "Beautiful Moroccan surroundings"
+    ]
+  },
+  {
+    "id": 18,
+    "image": "weddings/wedding18.jpg",
+    "title": "An Intimate Copenhagen Wedding",
+    "style": "Modern",
+    "description": "A simple and elegant Scandinavian wedding with close family.",
+    "location": "Copenhagen, Denmark",
+    "date": "Not specified",
+    "venue": "Copenhagen City Hall (Ceremony)",
+    "theme": "Scandinavian Simplicity",
+    "story": "Mai and Darius chose an intimate spring wedding at Copenhagen City Hall. After their civil ceremony, they spent time with their family in the City Hall Garden before continuing their celebration at Tivoli Gardens.",
+    "highlights": [
+      "Intimate civil ceremony",
+      "Simple and elegant details",
+      "Family celebration at Tivoli Gardens"
+    ]
+  },
+  {
+    "id": 17,
+    "image": "weddings/wedding17.jpg",
+    "title": "An Enchanted Mountain Wedding in Lebanon",
+    "style": "Outdoor",
+    "description": "A romantic mountain wedding inspired by enchanted gardens.",
+    "location": "Metn Mountains, Lebanon",
+    "date": "August 15, 2021",
+    "venue": "Silk Valley Resort",
+    "theme": "Enchanted Mountain Garden",
+    "story": "Monique Ghorayeb and Elie Abdou celebrated their wedding at Silk Valley Resort with 250 guests. The venue was surrounded by pine forests, and the celebration featured garden-inspired floral decorations and an elegant Elie Saab bridal gown.",
+    "highlights": [
+      "Beautiful mountain surroundings",
+      "Natural pine forests",
+      "Garden-inspired decorations"
+    ]
+  },
+  {
+    "id": 16,
+    "image": "weddings/wedding16.jpg",
+    "title": "A Timeless Wedding in London",
+    "style": "Classic",
+    "description": "A traditional wedding celebrating timeless bridal elegance.",
+    "location": "London, UK",
+    "date": "Not specified",
+    "venue": "London Oratory (Ceremony)",
+    "theme": "Timeless British Elegance",
+    "story": "Eleanor Preston celebrated her wedding at the London Oratory. Her bridal look featured a long-sleeved Sassi Holford gown and a matching veil. The couple incorporated religious traditions and music into their wedding ceremony.",
+    "highlights": [
+      "Historic church architecture",
+      "Classic long-sleeved bridal gown",
+      "Traditional wedding ceremony"
+    ]
+  },
+  {
+    "id": 10,
+    "image": "weddings/wedding10.jpg",
+    "title": "A Lakeside Wedding at Villa del Balbianello",
+    "style": "Romantic",
+    "description": "An elegant lakeside wedding surrounded by historic arches and mountain views.",
+    "location": "Lake Como, Italy",
+    "date": "Not specified",
+    "venue": "Villa del Balbianello",
+    "theme": "Romantic Lakeside Elegance",
+    "story": "Frankie and Will celebrated their wedding at Villa del Balbianello on Lake Como. The historic architecture, greenery-covered arches, white floral arrangements and beautiful lake views created an elegant wedding atmosphere.",
+    "highlights": [
+      "Beautiful lakeside ceremony",
+      "Historic stone arches",
+      "White flowers and natural greenery"
+    ]
+  },
+  {
+    "id": 20,
+    "image": "weddings/wedding20.jpg",
+    "title": "A Multicultural Wedding in Andalusia",
+    "style": "Rustic",
+    "description": "A countryside wedding combining cultural traditions and Spanish architecture.",
+    "location": "Cadiz, Andalusia, Spain",
+    "date": "August 22, 2025",
+    "venue": "Hacienda El Rosalejo",
+    "theme": "Multicultural Rustic Elegance",
+    "story": "Sabrina and Aditya welcomed 80 guests to Hacienda El Rosalejo, a historic farmhouse in southern Spain. Their celebration combined a traditional Hindu wedding ceremony with Spanish music, flamenco performances and beautiful countryside scenery.",
+    "highlights": [
+      "Traditional Hindu ceremony",
+      "Spanish countryside architecture",
+      "Flamenco performances"
+    ]
+  },
+  {
+    "id": 22,
+    "image": "weddings/wedding22.jpg",
+    "title": "A Traditional Malaysian Wedding",
+    "style": "Classic",
+    "description": "A beautiful celebration combining Malay and Chinese wedding traditions.",
+    "location": "Melaka, Malaysia",
+    "date": "Not specified",
+    "venue": "Masjid Al-Azim (Nikah Ceremony)",
+    "theme": "Traditional Malaysian Elegance",
+    "story": "Natalie and Amir celebrated their marriage through a combination of Malay and Chinese traditions. Natalie wore a white baju kurung and hijab, while Amir wore traditional Malay attire. Their wedding included a Nikah ceremony and a Chinese tea ceremony.",
+    "highlights": [
+      "Traditional Malaysian attire",
+      "Nikah ceremony",
+      "Chinese tea ceremony"
+    ]
+  },
+  {
+    "id": 24,
+    "image": "weddings/wedding24.jpg",
+    "title": "A Tropical Garden Wedding in Bali",
+    "style": "Garden",
+    "description": "An intimate tropical garden wedding overlooking beautiful rice fields.",
+    "location": "Seminyak, Bali, Indonesia",
+    "date": "August 2022",
+    "venue": "Private Garden Villa",
+    "theme": "Tropical Garden Romance",
+    "story": "Virginie and Thomas celebrated their wedding in a private villa in Bali after postponing their plans because of the pandemic. Their celebration was surrounded by tropical gardens and rice fields, creating a peaceful and intimate atmosphere.",
+    "highlights": [
+      "Beautiful tropical gardens",
+      "Natural rice field views",
+      "Intimate villa celebration"
+    ]
+  },
+  {
+    "id": 13,
+    "image": "weddings/wedding13.jpg",
+    "title": "A Romantic Bosphorus Wedding",
+    "style": "Romantic",
+    "description": "An elegant wedding celebration overlooking the Bosphorus.",
+    "location": "Istanbul, Turkey",
+    "date": "Not specified",
+    "venue": "Sait Halim Pasha Mansion",
+    "theme": "Bosphorus Waterfront Romance",
+    "story": "Ilknur and Onur celebrated their wedding at Sait Halim Pasha Mansion in Istanbul. The historic mansion and beautiful waterfront scenery provided an elegant setting for their wedding photographs and family celebrations.",
+    "highlights": [
+      "Beautiful Bosphorus views",
+      "Historic mansion architecture",
+      "Elegant waterfront celebration"
+    ]
+  },
+  {
+    "id": 25,
+    "image": "weddings/wedding25.jpg",
+    "title": "A Traditional Saudi Wedding Celebration",
+    "style": "Classic",
+    "description": "An elegant wedding featuring floral decorations and traditional Saudi attire.",
+    "location": "Not confirmed",
+    "date": "October 2024",
+    "theme": "Traditional Arabian Floral Elegance",
+    "story": "Aseel and Omar Shabra celebrated their wedding in a garden-inspired setting decorated with greenery and beautiful floral arrangements. Aseel wore an embroidered lace bridal gown, while Omar wore a traditional bisht.",
+    "highlights": [
+      "Traditional Saudi attire",
+      "Elegant floral arrangements",
+      "Garden-inspired decorations"
+    ]
+  },
+  {
+    "id": 19,
+    "image": "weddings/wedding19.jpg",
+    "title": "A Romantic Wedding Overlooking the Swiss Alps",
+    "style": "Outdoor",
+    "description": "A meaningful wedding surrounded by beautiful lakes and mountains.",
+    "location": "Lucerne, Switzerland",
+    "date": "July 13",
+    "theme": "Alpine Romance",
+    "story": "Elle Chody and Jack Paul returned to Switzerland, where they had first met years earlier, to celebrate their wedding. The beautiful lake and Alpine scenery made the destination especially meaningful to their relationship.",
+    "highlights": [
+      "Swiss Alps scenery",
+      "Beautiful lakeside views",
+      "Meaningful destination celebration"
+    ]
+  },
+  {
+    "id": 23,
+    "image": "weddings/wedding23.jpg",
+    "title": "A Sunrise Wedding in Paris",
+    "style": "Romantic",
+    "description": "An intimate wedding overlooking the Eiffel Tower at sunrise.",
+    "location": "Paris, France",
+    "date": "Not specified",
+    "theme": "Parisian Sunrise Romance",
+    "story": "Jordan and Matthew returned to Paris after falling in love with the city during an earlier visit. They chose an intimate sunrise ceremony with the Eiffel Tower as their backdrop, surrounded by the romantic beauty of Paris.",
+    "highlights": [
+      "Eiffel Tower views",
+      "Intimate sunrise ceremony",
+      "Romantic Parisian surroundings"
+    ]
+  },
+  {
+    "id": 26,
+    "image": "weddings/wedding26.jpg",
+    "title": "An Elegant Palace Wedding in Vienna",
+    "style": "Classic",
+    "description": "An elegant multicultural wedding inside Vienna's historic Belvedere Palace.",
+    "location": "Vienna, Austria",
+    "date": "Not specified",
+    "venue": "Belvedere Palace",
+    "theme": "Royal Palace Elegance",
+    "story": "This wedding took place at the historic Belvedere Palace in Vienna. The celebration included a ceremony in the palace chapel, followed by dinner and dancing in the beautiful Marble Hall with family and friends.",
+    "highlights": [
+      "Historic palace architecture",
+      "Elegant Marble Hall",
+      "Traditional chapel ceremony"
+    ]
+  },
+  {
+    "id": 28,
+    "image": "weddings/wedding28.jpg",
+    "title": "A Vineyard Wedding Celebration",
+    "style": "Rustic",
+    "description": "A charming celebration surrounded by vineyards and mountain scenery.",
+    "location": "Boschendal, South Africa",
+    "date": "Not specified",
+    "venue": "Boschendal Wine Estate",
+    "theme": "Rustic Vineyard Romance",
+    "story": "After holding a small civil ceremony in Scotland, the couple welcomed their guests to Boschendal Estate near Cape Town. The natural vineyard surroundings, mountain scenery and floral decorations created a charming outdoor wedding atmosphere.",
+    "highlights": [
+      "Beautiful vineyard landscapes",
+      "Natural mountain scenery",
+      "Elegant outdoor celebration"
+    ]
+  },
+  {
+    "id": 27,
+    "image": "weddings/wedding27.jpg",
+    "title": "A Traditional Japanese Wedding",
+    "style": "Classic",
+    "description": "A traditional Shinto wedding celebrating Japanese culture.",
+    "location": "Kyoto, Japan",
+    "date": "Not specified",
+    "theme": "Traditional Japanese Heritage",
+    "story": "Mika and Mike chose Kyoto for their destination wedding. They wore traditional Japanese kimono and participated in a Shinto wedding ceremony, celebrating their marriage through meaningful cultural traditions.",
+    "highlights": [
+      "Traditional Japanese kimono",
+      "Shinto wedding ceremony",
+      "Japanese cultural traditions"
+    ]
+  },
+  {
+    "id": 21,
+    "image": "weddings/wedding21.jpg",
+    "title": "A Wedding at the Pyramids of Giza",
+    "style": "Outdoor",
+    "description": "An unforgettable wedding overlooking the historic Pyramids of Giza.",
+    "location": "Giza, Egypt",
+    "date": "Not specified",
+    "theme": "Modern Egyptian Heritage",
+    "story": "Lamia Rady and Youssef Helmy celebrated their wedding overlooking the Pyramids of Giza. Their celebration honored Egyptian heritage through a modern wedding design surrounded by one of the country's most iconic historic landmarks.",
+    "highlights": [
+      "Views of the Pyramids of Giza",
+      "Historic Egyptian surroundings",
+      "Modern wedding design"
+    ]
+  },
+  {
+    "id": 29,
+    "image": "weddings/wedding29.jpg",
+    "title": "An Elegant Wedding in Oman",
+    "style": "Classic",
+    "description": "An intimate multicultural wedding celebrated in Muscat.",
+    "location": "Muscat, Oman",
+    "date": "December 2023",
+    "venue": "Ghala Church and Al Bustan Palace",
+    "theme": "Multicultural Wedding Elegance",
+    "story": "Ann Marie and Jonathan celebrated their wedding in Oman, where Ann Marie grew up. Their ceremony took place at Ghala Church, while other celebrations were held at Al Bustan Palace with family and friends.",
+    "highlights": [
+      "Traditional church ceremony",
+      "Elegant palace celebration",
+      "Meaningful family traditions"
+    ]
+  },
+  {
+    "id": 30,
+    "image": "weddings/wedding30.jpg",
+    "title": "A Magical Winter Wedding",
+    "style": "Romantic",
+    "description": "A romantic winter wedding surrounded by snowy Finnish landscapes.",
+    "location": "Rovaniemi, Finland",
+    "date": "Not specified",
+    "venue": "Rovaniemi Church (Ceremony)",
+    "theme": "Winter Wonderland",
+    "story": "Jaana and Tuomas celebrated their wedding in Finnish Lapland. Their ceremony took place at the historic Rovaniemi Church, surrounded by beautiful winter scenery. Their celebration also featured fireworks and a visit to an ice chapel.",
+    "highlights": [
+      "Beautiful snowy landscapes",
+      "Historic church ceremony",
+      "Magical winter atmosphere"
+    ]
+  }
+]

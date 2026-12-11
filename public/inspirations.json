@@ -1,0 +1,782 @@
+[
+  {
+    "id": 1,
+    "title": "Romantic Floral Decor",
+    "category": "Decor",
+    "description": "Beautiful floral decorations for a romantic wedding.",
+    "details": "Create a romantic wedding atmosphere using pink and white roses.",
+    "image": "inspiration/decor/decor1.jpg",
+    "tips": [
+      "Choose soft floral colors.",
+      "Use fresh seasonal flowers.",
+      "Add warm lighting."
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Princess Wedding Dress",
+    "category": "Dresses",
+    "description": "A beautiful royal dress for a fairytale wedding.",
+    "details": "A princess wedding dress features a fitted bodice and a full skirt, creating a romantic and royal bridal look.",
+    "image": "inspiration/dresses/dress1.jpg",
+    "tips": [
+      "Choose simple and elegant accessories.",
+      "Select a comfortable skirt.",
+      "Match the dress with a classic wedding theme."
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Classic White Wedding Cake",
+    "category": "Cakes",
+    "description": "A timeless white cake for an elegant wedding.",
+    "details": "A classic white wedding cake combines simple decorations and beautiful layers for a timeless celebration.",
+    "image": "inspiration/cakes/cake1.jpg",
+    "tips": [
+      "Choose elegant white frosting.",
+      "Keep decorations simple.",
+      "Match the cake with your wedding theme."
+    ]
+  },
+  {
+    "id": 56,
+    "title": "Romantic Garden Wedding",
+    "category": "Garden",
+    "description": "A romantic outdoor celebration surrounded by flowers.",
+    "details": "Create a magical garden wedding with natural flowers, greenery and warm decorative lighting.",
+    "image": "inspiration/garden/garden1.jpg",
+    "tips": [
+      "Use string lights for evening celebrations.",
+      "Choose natural floral decorations.",
+      "Prepare a backup plan for bad weather."
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Romantic Pink Flowers",
+    "category": "Flowers",
+    "description": "Beautiful pink roses for a romantic wedding table.",
+    "details": "Combine blush pink roses, soft fabrics and candles to create a romantic and elegant table setting.",
+    "image": "inspiration/flowers/flower1.jpg",
+    "tips": [
+      "Choose soft pink and ivory flowers.",
+      "Add candles for warm lighting.",
+      "Use matching table linens."
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Blush Pink Romance",
+    "category": "Themes",
+    "description": "A soft and romantic wedding theme with blush pink colors.",
+    "details": "Combine blush pink, ivory and soft beige to create a warm and romantic wedding atmosphere.",
+    "image": "inspiration/themes/theme1.jpg",
+    "tips": [
+      "Use blush pink and ivory as main colors.",
+      "Choose soft floral arrangements.",
+      "Add warm and romantic lighting."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Classic Luxury Decor",
+    "category": "Decor",
+    "description": "Elegant white and gold wedding decorations.",
+    "details": "Create a luxurious celebration with classic decorations and golden details.",
+    "image": "inspiration/decor/decor2.jpg",
+    "tips": [
+      "Use white and gold colors.",
+      "Choose elegant chandeliers.",
+      "Add luxurious floral arrangements."
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Mermaid Wedding Dress",
+    "category": "Dresses",
+    "description": "An elegant fitted dress with a dramatic skirt.",
+    "details": "A mermaid dress creates an elegant silhouette with a fitted design that flares near the knees.",
+    "image": "inspiration/dresses/dress2.jpg",
+    "tips": [
+      "Make sure you can move comfortably.",
+      "Choose simple bridal accessories.",
+      "Consider lightweight fabrics."
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Romantic Floral Cake",
+    "category": "Cakes",
+    "description": "A romantic cake decorated with beautiful flowers.",
+    "details": "Floral wedding cakes combine soft colors and delicate flower decorations to create a romantic design.",
+    "image": "inspiration/cakes/cake2.jpg",
+    "tips": [
+      "Choose edible or food-safe flowers.",
+      "Use soft pink and ivory colors.",
+      "Match the flowers with your wedding bouquet."
+    ]
+  },
+  {
+    "id": 57,
+    "title": "Beach Wedding",
+    "category": "Garden",
+    "description": "A beautiful wedding celebration beside the ocean.",
+    "details": "A beach wedding combines natural coastal views, soft colors and a relaxed romantic atmosphere.",
+    "image": "inspiration/garden/garden2.jpg",
+    "tips": [
+      "Choose lightweight decorations.",
+      "Consider the wind and weather.",
+      "Plan the ceremony around sunset."
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Classic White Arrangements",
+    "category": "Flowers",
+    "description": "Timeless white flowers for an elegant celebration.",
+    "details": "White roses and elegant table accessories create a clean and sophisticated wedding atmosphere.",
+    "image": "inspiration/flowers/flower2.jpg",
+    "tips": [
+      "Choose fresh white flowers.",
+      "Use simple glass vases.",
+      "Add elegant crystal accessories."
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Sage Green Elegance",
+    "category": "Themes",
+    "description": "A natural and elegant theme inspired by greenery.",
+    "details": "Sage green combined with ivory and natural materials creates a peaceful and elegant wedding style.",
+    "image": "inspiration/themes/theme2.jpg",
+    "tips": [
+      "Use eucalyptus and natural greenery.",
+      "Combine sage green with white flowers.",
+      "Choose simple wooden decorations."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Modern Minimalist Decor",
+    "category": "Decor",
+    "description": "Simple and modern wedding decorations.",
+    "details": "Keep your wedding decorations clean and elegant with neutral colors.",
+    "image": "inspiration/decor/decor3.jpg",
+    "tips": [
+      "Choose neutral colors.",
+      "Avoid excessive decorations.",
+      "Focus on simple details."
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Minimalist Satin Dress",
+    "category": "Dresses",
+    "description": "Simple beauty with elegant satin fabric.",
+    "details": "A minimalist satin dress offers a clean and modern bridal look without excessive decorations.",
+    "image": "inspiration/dresses/dress3.jpg",
+    "tips": [
+      "Choose high-quality satin fabric.",
+      "Keep accessories simple.",
+      "Choose elegant bridal shoes."
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Golden Luxury Cake",
+    "category": "Cakes",
+    "description": "A luxurious wedding cake with golden details.",
+    "details": "Golden decorations add a sophisticated and luxurious touch to a classic wedding cake.",
+    "image": "inspiration/cakes/cake3.jpg",
+    "tips": [
+      "Use edible gold decorations.",
+      "Combine gold with white or ivory.",
+      "Keep the design balanced."
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Enchanted Forest Wedding",
+    "category": "Garden",
+    "description": "A magical wedding surrounded by trees and nature.",
+    "details": "Create a fairytale atmosphere with tall trees, fairy lights and beautiful natural decorations.",
+    "image": "inspiration/garden/garden3.jpg",
+    "tips": [
+      "Use warm decorative lighting.",
+      "Choose natural wooden accessories.",
+      "Provide comfortable pathways for guests."
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Golden Table Elegance",
+    "category": "Flowers",
+    "description": "Luxurious table settings with golden details.",
+    "details": "Combine golden cutlery, elegant plates and white floral arrangements to create a luxurious wedding table.",
+    "image": "inspiration/flowers/flower3.jpg",
+    "tips": [
+      "Choose golden table accessories.",
+      "Combine gold with white flowers.",
+      "Keep the decorations balanced."
+    ]
+  },
+  {
+    "id": 38,
+    "title": "White & Gold Theme",
+    "category": "Themes",
+    "description": "A luxurious wedding theme with white and golden details.",
+    "details": "White and gold create a timeless and sophisticated wedding atmosphere with elegant decorations.",
+    "image": "inspiration/themes/theme3.jpg",
+    "tips": [
+      "Use white as the main color.",
+      "Add golden decorative details.",
+      "Choose elegant table accessories."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Rustic Wedding Decor",
+    "category": "Decor",
+    "description": "Natural wooden decorations and greenery.",
+    "details": "Create a warm atmosphere using wooden details and natural flowers.",
+    "image": "inspiration/decor/decor4.jpg",
+    "tips": [
+      "Use natural wood.",
+      "Add greenery and flowers.",
+      "Choose warm lighting."
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Classic Lace Dress",
+    "category": "Dresses",
+    "description": "Timeless elegance with beautiful lace details.",
+    "details": "A classic lace wedding dress creates a romantic bridal look with delicate floral patterns.",
+    "image": "inspiration/dresses/dress4.jpg",
+    "tips": [
+      "Choose soft and comfortable lace.",
+      "Match your veil with the dress.",
+      "Keep jewelry minimal."
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Modern Minimalist Cake",
+    "category": "Cakes",
+    "description": "Simple and modern beauty for your wedding.",
+    "details": "A minimalist wedding cake focuses on clean shapes, smooth frosting and simple elegant details.",
+    "image": "inspiration/cakes/cake4.jpg",
+    "tips": [
+      "Choose neutral colors.",
+      "Avoid excessive decorations.",
+      "Focus on clean and elegant shapes."
+    ]
+  },
+  {
+    "id": 59,
+    "title": "Mountain View Wedding",
+    "category": "Garden",
+    "description": "An unforgettable wedding with stunning mountain views.",
+    "details": "A mountain wedding offers breathtaking natural scenery and a peaceful atmosphere for your special day.",
+    "image": "inspiration/garden/garden4.jpg",
+    "tips": [
+      "Choose a venue with beautiful views.",
+      "Prepare for changing temperatures.",
+      "Keep decorations simple and natural."
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Natural Greenery Tables",
+    "category": "Flowers",
+    "description": "Fresh greenery for a natural wedding atmosphere.",
+    "details": "Use eucalyptus, natural leaves and wooden details to create a relaxed and beautiful table setting.",
+    "image": "inspiration/flowers/flower4.jpg",
+    "tips": [
+      "Choose fresh seasonal greenery.",
+      "Use natural wooden elements.",
+      "Add small white flowers."
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Lavender Dream",
+    "category": "Themes",
+    "description": "A dreamy wedding theme with soft purple shades.",
+    "details": "Lavender and lilac colors create a romantic and relaxing atmosphere, especially for spring weddings.",
+    "image": "inspiration/themes/theme4.jpg",
+    "tips": [
+      "Combine lavender with ivory.",
+      "Use lavender flowers in decorations.",
+      "Choose soft purple table accessories."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Elegant Wedding Stage",
+    "category": "Decor",
+    "description": "A beautiful stage for unforgettable moments.",
+    "details": "Design an elegant wedding stage using flowers and soft fabrics.",
+    "image": "inspiration/decor/decor5.jpg",
+    "tips": [
+      "Choose matching floral colors.",
+      "Use soft background fabrics.",
+      "Add elegant lighting."
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Off-Shoulder Dress",
+    "category": "Dresses",
+    "description": "A romantic and elegant bridal neckline.",
+    "details": "An off-shoulder wedding dress creates a soft and romantic look that highlights the neckline.",
+    "image": "inspiration/dresses/dress5.jpg",
+    "tips": [
+      "Choose a comfortable neckline.",
+      "Try an elegant bridal necklace.",
+      "Consider a simple hairstyle."
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Rustic Naked Cake",
+    "category": "Cakes",
+    "description": "A natural cake perfect for rustic celebrations.",
+    "details": "A naked wedding cake features visible cake layers decorated with fresh fruits and natural details.",
+    "image": "inspiration/cakes/cake5.jpg",
+    "tips": [
+      "Choose fresh seasonal fruits.",
+      "Use natural decorations.",
+      "Match the cake with an outdoor wedding theme."
+    ]
+  },
+  {
+    "id": 60,
+    "title": "Botanical Glasshouse Wedding",
+    "category": "Garden",
+    "description": "An elegant celebration surrounded by beautiful greenery.",
+    "details": "A glasshouse wedding combines natural sunlight, beautiful plants and elegant indoor decorations.",
+    "image": "inspiration/garden/garden5.jpg",
+    "tips": [
+      "Use fresh greenery and flowers.",
+      "Take advantage of natural lighting.",
+      "Ensure comfortable ventilation."
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Candlelight Table Setting",
+    "category": "Flowers",
+    "description": "Create a romantic atmosphere with elegant candles.",
+    "details": "Soft candlelight combined with delicate flowers creates a warm and intimate wedding dinner.",
+    "image": "inspiration/flowers/flower5.jpg",
+    "tips": [
+      "Use candles of different heights.",
+      "Choose safe candle holders.",
+      "Combine candles with soft floral colors."
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Bohemian Earth Tones",
+    "category": "Themes",
+    "description": "A warm wedding theme inspired by natural earthy colors.",
+    "details": "Terracotta, beige and warm brown colors create a relaxed bohemian wedding atmosphere.",
+    "image": "inspiration/themes/theme5.jpg",
+    "tips": [
+      "Use natural and earthy colors.",
+      "Choose dried flowers.",
+      "Add wooden and woven decorations."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Candlelight Decorations",
+    "category": "Decor",
+    "description": "Create a magical atmosphere with candles.",
+    "details": "Use candles and warm lighting to create a romantic wedding setting.",
+    "image": "inspiration/decor/decor6.jpg",
+    "tips": [
+      "Choose warm candle colors.",
+      "Use candles of different heights.",
+      "Use safe candle holders."
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Bohemian Wedding Dress",
+    "category": "Dresses",
+    "description": "A relaxed bridal style inspired by nature.",
+    "details": "Bohemian wedding dresses feature flowing fabrics and natural details, making them ideal for outdoor celebrations.",
+    "image": "inspiration/dresses/dress6.jpg",
+    "tips": [
+      "Choose lightweight fabrics.",
+      "Add natural floral accessories.",
+      "Consider an outdoor wedding theme."
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Elegant Pearl Cake",
+    "category": "Cakes",
+    "description": "A sophisticated cake with delicate pearl details.",
+    "details": "Pearl decorations create a soft and elegant wedding cake inspired by classic bridal fashion.",
+    "image": "inspiration/cakes/cake6.jpg",
+    "tips": [
+      "Choose edible pearl decorations.",
+      "Use soft ivory colors.",
+      "Keep additional decorations minimal."
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Countryside Wedding",
+    "category": "Garden",
+    "description": "A peaceful wedding inspired by countryside beauty.",
+    "details": "A countryside wedding combines natural landscapes, rustic details and a warm welcoming atmosphere.",
+    "image": "inspiration/garden/garden6.jpg",
+    "tips": [
+      "Choose natural wooden decorations.",
+      "Use seasonal flowers.",
+      "Create comfortable seating areas."
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Lavender Floral Tables",
+    "category": "Flowers",
+    "description": "Soft purple flowers for a dreamy wedding table.",
+    "details": "Lavender and lilac flowers combined with ivory decorations create a romantic and peaceful atmosphere.",
+    "image": "inspiration/flowers/flower6.jpg",
+    "tips": [
+      "Combine lavender with white flowers.",
+      "Choose matching table accessories.",
+      "Keep the floral arrangements simple."
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Black & White Elegance",
+    "category": "Themes",
+    "description": "A sophisticated and modern monochrome wedding theme.",
+    "details": "Black and white create a bold and elegant wedding style with clean and timeless details.",
+    "image": "inspiration/themes/theme6.jpg",
+    "tips": [
+      "Keep the color palette simple.",
+      "Use elegant black accessories.",
+      "Add white flowers for contrast."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Wedding Entrance Decor",
+    "category": "Decor",
+    "description": "Welcome your guests with a beautiful entrance.",
+    "details": "Decorate your wedding entrance with elegant flowers and beautiful lighting.",
+    "image": "inspiration/decor/decor7.jpg",
+    "tips": [
+      "Use a beautiful floral entrance.",
+      "Match the wedding theme.",
+      "Keep the entrance spacious."
+    ]
+  },
+  {
+    "id": 22,
+    "title": "A-Line Wedding Dress",
+    "category": "Dresses",
+    "description": "A graceful and timeless bridal silhouette.",
+    "details": "An A-line wedding dress gradually widens from the waist, creating an elegant and balanced shape.",
+    "image": "inspiration/dresses/dress7.jpg",
+    "tips": [
+      "Choose a comfortable waistline.",
+      "Select suitable bridal shoes.",
+      "Match the veil with the dress."
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Marble Wedding Cake",
+    "category": "Cakes",
+    "description": "A modern cake with a beautiful marble effect.",
+    "details": "Marble wedding cakes combine artistic patterns and elegant colors for a unique modern design.",
+    "image": "inspiration/cakes/cake7.jpg",
+    "tips": [
+      "Choose matching marble colors.",
+      "Add subtle golden details.",
+      "Keep the overall design simple."
+    ]
+  },
+  {
+    "id": 62,
+    "title": "Rooftop Wedding",
+    "category": "Garden",
+    "description": "A modern wedding with beautiful city views.",
+    "details": "A rooftop wedding offers a stylish atmosphere with panoramic city views and elegant evening lighting.",
+    "image": "inspiration/garden/garden7.jpg",
+    "tips": [
+      "Choose a venue with beautiful views.",
+      "Use secure decorations suitable for wind.",
+      "Add romantic evening lighting."
+    ]
+  },
+  {
+    "id": 52,
+    "title": "Minimalist Table Setting",
+    "category": "Flowers",
+    "description": "Simple and modern table decorations.",
+    "details": "A minimalist table setting uses neutral colors, small floral arrangements and elegant simple accessories.",
+    "image": "inspiration/flowers/flower7.jpg",
+    "tips": [
+      "Choose neutral table linens.",
+      "Use small floral arrangements.",
+      "Avoid overcrowding the table."
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Burgundy Romance",
+    "category": "Themes",
+    "description": "A rich and romantic theme with deep red colors.",
+    "details": "Burgundy combined with ivory and dusty rose creates a luxurious and romantic wedding atmosphere.",
+    "image": "inspiration/themes/theme7.jpg",
+    "tips": [
+      "Use burgundy as an accent color.",
+      "Choose deep red floral arrangements.",
+      "Add golden details for elegance."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Hanging Floral Decor",
+    "category": "Decor",
+    "description": "Elegant hanging flowers and ceiling decorations.",
+    "details": "Add a luxurious touch with hanging flowers and decorative lights.",
+    "image": "inspiration/decor/decor8.jpg",
+    "tips": [
+      "Choose lightweight decorations.",
+      "Use matching floral colors.",
+      "Add soft lighting."
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Modest Wedding Dress",
+    "category": "Dresses",
+    "description": "Elegant bridal fashion with modest details.",
+    "details": "A modest wedding dress combines elegant fabrics, long sleeves and refined details for a graceful bridal look.",
+    "image": "inspiration/dresses/dress8.jpg",
+    "tips": [
+      "Choose comfortable and breathable fabrics.",
+      "Select elegant sleeve details.",
+      "Coordinate your bridal accessories."
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Vintage Wedding Cake",
+    "category": "Cakes",
+    "description": "A romantic cake inspired by classic designs.",
+    "details": "Vintage wedding cakes feature traditional frosting patterns and delicate decorative details.",
+    "image": "inspiration/cakes/cake8.jpg",
+    "tips": [
+      "Choose classic frosting patterns.",
+      "Use soft pastel colors.",
+      "Match the cake with vintage decorations."
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Lakeside Wedding",
+    "category": "Garden",
+    "description": "A peaceful and romantic wedding beside the lake.",
+    "details": "A lakeside wedding combines beautiful water views, natural surroundings and elegant floral decorations.",
+    "image": "inspiration/garden/garden8.jpg",
+    "tips": [
+      "Choose a safe waterfront location.",
+      "Use soft and natural colors.",
+      "Plan beautiful sunset photographs."
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Burgundy Floral Tables",
+    "category": "Flowers",
+    "description": "Rich red flowers for a luxurious wedding atmosphere.",
+    "details": "Burgundy roses combined with golden accessories and warm lighting create a dramatic and romantic table setting.",
+    "image": "inspiration/flowers/flower8.jpg",
+    "tips": [
+      "Choose deep red and burgundy flowers.",
+      "Add subtle golden details.",
+      "Balance dark colors with ivory."
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Dusty Blue Wedding",
+    "category": "Themes",
+    "description": "A peaceful and elegant theme with soft blue tones.",
+    "details": "Dusty blue and ivory create a fresh and timeless wedding style suitable for indoor and outdoor celebrations.",
+    "image": "inspiration/themes/theme8.jpg",
+    "tips": [
+      "Combine dusty blue with white.",
+      "Choose matching table linens.",
+      "Add silver or neutral accessories."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Romantic Sweetheart Table",
+    "category": "Decor",
+    "description": "A special table for the bride and groom.",
+    "details": "Create a beautiful sweetheart table with flowers and elegant accessories.",
+    "image": "inspiration/decor/decor9.jpg",
+    "tips": [
+      "Choose elegant table linens.",
+      "Add flowers and candles.",
+      "Match the overall wedding theme."
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Vintage Wedding Dress",
+    "category": "Dresses",
+    "description": "A romantic dress inspired by timeless fashion.",
+    "details": "Vintage wedding dresses combine classic silhouettes, delicate embroidery and elegant pearl details.",
+    "image": "inspiration/dresses/dress9.jpg",
+    "tips": [
+      "Choose classic pearl accessories.",
+      "Consider a vintage hairstyle.",
+      "Use soft and romantic colors."
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Botanical Wedding Cake",
+    "category": "Cakes",
+    "description": "A beautiful cake inspired by nature.",
+    "details": "Botanical wedding cakes combine natural green tones and floral details for a fresh and elegant look.",
+    "image": "inspiration/cakes/cake9.jpg",
+    "tips": [
+      "Choose food-safe botanical decorations.",
+      "Combine sage green with ivory.",
+      "Match the cake with natural wedding decorations."
+    ]
+  },
+  {
+    "id": 64,
+    "title": "Elegant Tent Wedding",
+    "category": "Garden",
+    "description": "A luxurious outdoor wedding under an elegant tent.",
+    "details": "A wedding tent provides a comfortable outdoor setting with beautiful fabrics, chandeliers and floral arrangements.",
+    "image": "inspiration/garden/garden9.jpg",
+    "tips": [
+      "Choose a strong and spacious tent.",
+      "Use elegant hanging lights.",
+      "Provide comfortable seating for guests."
+    ]
+  },
+  {
+    "id": 54,
+    "title": "Luxury Floral Centerpieces",
+    "category": "Flowers",
+    "description": "Elegant tall flowers for a grand celebration.",
+    "details": "Tall floral centerpieces add elegance and height to wedding tables, creating a luxurious reception atmosphere.",
+    "image": "inspiration/flowers/flower9.jpg",
+    "tips": [
+      "Choose stable floral stands.",
+      "Keep guests' views unobstructed.",
+      "Use matching floral colors."
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Champagne & Ivory",
+    "category": "Themes",
+    "description": "A luxurious neutral theme with elegant champagne tones.",
+    "details": "Champagne, ivory and cream colors create a soft and sophisticated wedding atmosphere.",
+    "image": "inspiration/themes/theme9.jpg",
+    "tips": [
+      "Choose champagne and ivory fabrics.",
+      "Use soft white floral arrangements.",
+      "Add warm lighting and subtle gold details."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Bohemian Wedding Decor",
+    "category": "Decor",
+    "description": "Natural and relaxed wedding decorations.",
+    "details": "Create a bohemian atmosphere using dried flowers and natural materials.",
+    "image": "inspiration/decor/decor10.jpg",
+    "tips": [
+      "Use dried flowers.",
+      "Choose beige and earthy colors.",
+      "Add natural textures."
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Luxury Sparkling Dress",
+    "category": "Dresses",
+    "description": "A glamorous dress with sparkling details.",
+    "details": "A luxury sparkling wedding dress features beautiful crystals and intricate embroidery for a glamorous bridal look.",
+    "image": "inspiration/dresses/dress10.jpg",
+    "tips": [
+      "Keep additional jewelry simple.",
+      "Check the comfort and weight of the dress.",
+      "Choose lighting that highlights the details."
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Royal Wedding Cake",
+    "category": "Cakes",
+    "description": "A grand wedding cake for a royal celebration.",
+    "details": "A royal wedding cake features multiple tiers, luxurious decorations and elegant floral details.",
+    "image": "inspiration/cakes/cake10.jpg",
+    "tips": [
+      "Choose the number of tiers based on guest count.",
+      "Use elegant floral decorations.",
+      "Create a beautiful cake display table."
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Golden Sunset Wedding",
+    "category": "Garden",
+    "description": "A romantic celebration under the golden sunset.",
+    "details": "A sunset wedding creates a warm and magical atmosphere with golden natural light and beautiful outdoor views.",
+    "image": "inspiration/garden/garden10.jpg",
+    "tips": [
+      "Plan the ceremony before sunset.",
+      "Choose warm and neutral colors.",
+      "Prepare lighting for the evening."
+    ]
+  },
+  {
+    "id": 55,
+    "title": "Spring Blossom Tables",
+    "category": "Flowers",
+    "description": "Fresh and colorful flowers inspired by spring.",
+    "details": "Combine peach, pink and soft yellow flowers to create a cheerful and romantic spring wedding table.",
+    "image": "inspiration/flowers/flower10.jpg",
+    "tips": [
+      "Choose fresh seasonal flowers.",
+      "Use soft pastel colors.",
+      "Add simple and elegant accessories."
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Peach Blossom Theme",
+    "category": "Themes",
+    "description": "A fresh and cheerful wedding theme with peach colors.",
+    "details": "Soft peach, coral and ivory create a beautiful spring-inspired wedding atmosphere.",
+    "image": "inspiration/themes/theme10.jpg",
+    "tips": [
+      "Choose peach and cream as main colors.",
+      "Use seasonal spring flowers.",
+      "Keep decorations light and romantic."
+    ]
+  }
+]

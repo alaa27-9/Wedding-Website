@@ -1,0 +1,842 @@
+[
+  {
+    "id": 1,
+    "image": "shop/dresses/dress1.jpg",
+    "title": "Royal Satin Dress",
+    "category": "Wedding Dresses",
+    "description": "An elegant satin wedding dress with a royal silhouette.",
+    "price": 950,
+    "details": "A sophisticated bridal gown with a structured bodice and a flowing skirt, creating a timeless and elegant bridal look.",
+    "features": [
+      "Structured bodice",
+      "Elegant satin style",
+      "Flowing bridal skirt"
+    ]
+  },
+  {
+    "id": 11,
+    "image": "shop/shoes/shoe1.jpg",
+    "title": "Royal Pearl Heels",
+    "category": "Shoes",
+    "description": "Luxurious bridal heels with pearl and crystal bow details.",
+    "price": 220,
+    "details": "Elegant white bridal heels featuring a beautiful bow decorated with pearls and sparkling crystals.",
+    "features": [
+      "Pearl embellishments",
+      "Crystal bow",
+      "Elegant high heel"
+    ]
+  },
+  {
+    "id": 21,
+    "image": "shop/accessories/accessory1.jpg",
+    "title": "Elegant Crystal Set",
+    "category": "Accessories",
+    "description": "An elegant bridal jewelry set with sparkling crystal details.",
+    "price": 150,
+    "details": "A beautiful necklace and matching earrings featuring delicate teardrop crystals for a sophisticated bridal look.",
+    "features": [
+      "Teardrop crystal design",
+      "Matching necklace and earrings",
+      "Elegant bridal style"
+    ]
+  },
+  {
+    "id": 41,
+    "image": "shop/invitations/invitation1.jpg",
+    "title": "Royal Gold Invitation",
+    "category": "Wedding Invitations",
+    "description": "An elegant ivory wedding invitation with luxurious gold details.",
+    "price": 45,
+    "details": "A sophisticated wedding invitation featuring elegant golden lettering and a beautiful classic design for a royal celebration.",
+    "features": [
+      "Gold lettering",
+      "Ivory color",
+      "Elegant royal design"
+    ]
+  },
+  {
+    "id": 31,
+    "image": "shop/veils/veil1.jpg",
+    "title": "Royal Cathedral Veil",
+    "category": "Veils",
+    "description": "A luxurious cathedral-length veil with elegant lace edges.",
+    "price": 220,
+    "details": "A beautiful long bridal veil featuring delicate lace borders and a flowing train for a royal wedding look.",
+    "features": [
+      "Cathedral length",
+      "Elegant lace edges",
+      "Flowing bridal train"
+    ]
+  },
+  {
+    "id": 51,
+    "image": "shop/tiaras/tiara1.jpg",
+    "title": "Royal Princess Tiara",
+    "category": "Tiaras & Hair Accessories",
+    "description": "A luxurious silver-tone tiara with sparkling crystal details.",
+    "price": 180,
+    "details": "An elegant princess-inspired bridal tiara featuring beautiful crystal embellishments for a sophisticated royal wedding look.",
+    "features": [
+      "Sparkling crystal details",
+      "Silver-tone finish",
+      "Royal princess design"
+    ]
+  },
+  {
+    "id": 2,
+    "image": "shop/dresses/dress2.jpg",
+    "title": "Palace Lace Dress",
+    "category": "Wedding Dresses",
+    "description": "A luxurious wedding gown with romantic lace details.",
+    "price": 1500,
+    "details": "A romantic bridal gown inspired by palace weddings, combining delicate lace with a luxurious bridal silhouette.",
+    "features": [
+      "Delicate lace details",
+      "Romantic design",
+      "Elegant bridal silhouette"
+    ]
+  },
+  {
+    "id": 12,
+    "image": "shop/shoes/shoe2.jpg",
+    "title": "Elegant Pearl Bow Heels",
+    "category": "Shoes",
+    "description": "Romantic bridal heels with a beautiful pearl bow.",
+    "price": 180,
+    "details": "Sophisticated ivory wedding heels with an elegant ankle strap and decorative pearl bow.",
+    "features": [
+      "Decorative pearl bow",
+      "Ankle strap",
+      "Ivory bridal design"
+    ]
+  },
+  {
+    "id": 22,
+    "image": "shop/accessories/accessory2.jpg",
+    "title": "Royal Silver Jewelry Set",
+    "category": "Accessories",
+    "description": "A sophisticated silver-tone jewelry set for a royal bridal look.",
+    "price": 195,
+    "details": "A luxurious bridal jewelry set with coordinated accessories and sparkling decorative details.",
+    "features": [
+      "Silver-tone finish",
+      "Matching jewelry pieces",
+      "Royal-inspired design"
+    ]
+  },
+  {
+    "id": 42,
+    "image": "shop/invitations/invitation2.jpg",
+    "title": "Luxury Velvet Invitation",
+    "category": "Wedding Invitations",
+    "description": "A luxurious wedding invitation presented in an elegant velvet box.",
+    "price": 85,
+    "details": "A beautifully designed wedding invitation combining a transparent card with a luxurious green velvet presentation box.",
+    "features": [
+      "Velvet presentation box",
+      "Transparent invitation card",
+      "Elegant gold details"
+    ]
+  },
+  {
+    "id": 32,
+    "image": "shop/veils/veil2.jpg",
+    "title": "Elegant Pearl Veil",
+    "category": "Veils",
+    "description": "A romantic bridal veil decorated with delicate pearls.",
+    "price": 150,
+    "details": "An elegant wedding veil featuring beautiful pearl details that add a sophisticated touch to the bridal appearance.",
+    "features": [
+      "Pearl embellishments",
+      "Soft tulle",
+      "Romantic bridal style"
+    ]
+  },
+  {
+    "id": 52,
+    "image": "shop/tiaras/tiara2.jpg",
+    "title": "Pearl Elegance Headband",
+    "category": "Tiaras & Hair Accessories",
+    "description": "An elegant bridal headband decorated with pearls and crystals.",
+    "price": 125,
+    "details": "A sophisticated bridal headband combining delicate pearl details with sparkling crystals to complement an elegant wedding hairstyle.",
+    "features": [
+      "Pearl embellishments",
+      "Crystal accents",
+      "Elegant headband design"
+    ]
+  },
+  {
+    "id": 3,
+    "image": "shop/dresses/dress3.jpg",
+    "title": "Luxury Floral Gown",
+    "category": "Wedding Dresses",
+    "description": "A breathtaking bridal gown with elegant floral embroidery.",
+    "price": 1850,
+    "details": "A luxurious floral-inspired wedding dress designed to create a memorable bridal look with beautiful decorative details.",
+    "features": [
+      "Floral embroidery",
+      "Luxury bridal design",
+      "Romantic details"
+    ]
+  },
+  {
+    "id": 13,
+    "image": "shop/shoes/shoe3.jpg",
+    "title": "Diamond Bridal Heels",
+    "category": "Shoes",
+    "description": "Sparkling bridal heels with luxurious crystal details.",
+    "price": 195,
+    "details": "A glamorous pair of bridal heels featuring a sparkling crystal bow and elegant decorative straps.",
+    "features": [
+      "Crystal bow",
+      "Sparkling ankle straps",
+      "Luxury bridal style"
+    ]
+  },
+  {
+    "id": 23,
+    "image": "shop/accessories/accessory3.jpg",
+    "title": "Diamond Elegance Set",
+    "category": "Accessories",
+    "description": "A glamorous bridal jewelry set with diamond-inspired details.",
+    "price": 180,
+    "details": "An elegant necklace and earrings set featuring sparkling stones arranged in a sophisticated design that complements a wedding dress.",
+    "features": [
+      "Sparkling decorative stones",
+      "Matching earrings",
+      "Elegant silver-tone design"
+    ]
+  },
+  {
+    "id": 43,
+    "image": "shop/invitations/invitation3.jpg",
+    "title": "Romantic Blush Invitation",
+    "category": "Wedding Invitations",
+    "description": "A romantic wedding invitation with soft blush pink tones.",
+    "price": 55,
+    "details": "A graceful wedding invitation featuring romantic pink colors and elegant decorative details for a memorable celebration.",
+    "features": [
+      "Blush pink tones",
+      "Elegant typography",
+      "Romantic design"
+    ]
+  },
+  {
+    "id": 33,
+    "image": "shop/veils/veil3.jpg",
+    "title": "Romantic Floral Veil",
+    "category": "Veils",
+    "description": "A beautiful bridal veil with three-dimensional floral details.",
+    "price": 250,
+    "details": "A romantic wedding veil decorated with delicate white flowers, creating a graceful and memorable bridal look.",
+    "features": [
+      "Three-dimensional flowers",
+      "Flowing tulle",
+      "Romantic floral design"
+    ]
+  },
+  {
+    "id": 53,
+    "image": "shop/tiaras/tiara3.jpg",
+    "title": "Luxury Floral Hairpiece",
+    "category": "Tiaras & Hair Accessories",
+    "description": "A romantic bridal hairpiece with beautiful floral and pearl details.",
+    "price": 110,
+    "details": "A luxurious floral-inspired hair accessory featuring delicate white flowers and pearl decorations for a romantic bridal hairstyle.",
+    "features": [
+      "White floral details",
+      "Pearl embellishments",
+      "Romantic bridal design"
+    ]
+  },
+  {
+    "id": 4,
+    "image": "shop/dresses/dress4.jpg",
+    "title": "Royal Princess Gown",
+    "category": "Wedding Dresses",
+    "description": "A magnificent princess-style wedding dress.",
+    "price": 1600,
+    "details": "A stunning princess-inspired bridal gown with a fitted bodice and a voluminous skirt for a royal wedding appearance.",
+    "features": [
+      "Princess silhouette",
+      "Structured bodice",
+      "Voluminous skirt"
+    ]
+  },
+  {
+    "id": 14,
+    "image": "shop/shoes/shoe4.jpg",
+    "title": "Floral Lace Heels",
+    "category": "Shoes",
+    "description": "Romantic lace heels with delicate floral embroidery.",
+    "price": 145,
+    "details": "Beautiful wedding shoes combining delicate floral lace with an elegant block heel.",
+    "features": [
+      "Floral lace embroidery",
+      "Block heel",
+      "Romantic bridal design"
+    ]
+  },
+  {
+    "id": 24,
+    "image": "shop/accessories/accessory4.jpg",
+    "title": "Golden Blossom Set",
+    "category": "Accessories",
+    "description": "A romantic golden jewelry set with delicate floral details.",
+    "price": 140,
+    "details": "A beautiful bridal jewelry set inspired by flowers, combining warm golden tones with elegant decorative details.",
+    "features": [
+      "Floral-inspired design",
+      "Golden-tone finish",
+      "Matching necklace and earrings"
+    ]
+  },
+  {
+    "id": 44,
+    "image": "shop/invitations/invitation4.jpg",
+    "title": "Imperial Gatefold Invitation",
+    "category": "Wedding Invitations",
+    "description": "A royal wedding invitation with an elegant gatefold design.",
+    "price": 60,
+    "details": "A sophisticated wedding invitation featuring decorative golden patterns and a beautiful double-opening design.",
+    "features": [
+      "Gatefold design",
+      "Golden decorative patterns",
+      "Royal-inspired style"
+    ]
+  },
+  {
+    "id": 34,
+    "image": "shop/veils/veil4.jpg",
+    "title": "Spanish Mantilla Veil",
+    "category": "Veils",
+    "description": "A classic Spanish-inspired veil with beautiful lace borders.",
+    "price": 185,
+    "details": "An elegant mantilla-style bridal veil featuring decorative lace around the edges for a timeless wedding appearance.",
+    "features": [
+      "Mantilla design",
+      "Decorative lace borders",
+      "Classic bridal style"
+    ]
+  },
+  {
+    "id": 54,
+    "image": "shop/tiaras/tiara4.jpg",
+    "title": "Golden Majesty Tiara",
+    "category": "Tiaras & Hair Accessories",
+    "description": "A sophisticated golden tiara with sparkling decorative stones.",
+    "price": 150,
+    "details": "A beautiful golden-tone bridal tiara featuring elegant decorative stones and a refined royal-inspired design.",
+    "features": [
+      "Golden-tone finish",
+      "Sparkling decorative stones",
+      "Elegant royal design"
+    ]
+  },
+  {
+    "id": 5,
+    "image": "shop/dresses/dress5.jpg",
+    "title": "Elegant Couture Dress",
+    "category": "Wedding Dresses",
+    "description": "A sophisticated wedding gown with refined couture details.",
+    "price": 2100,
+    "details": "An elegant couture-inspired bridal gown combining luxurious decorative details with a sophisticated and graceful silhouette.",
+    "features": [
+      "Couture-inspired design",
+      "Elegant detailing",
+      "Refined silhouette"
+    ]
+  },
+  {
+    "id": 15,
+    "image": "shop/shoes/shoe5.jpg",
+    "title": "Luxury Crystal Heels",
+    "category": "Shoes",
+    "description": "Sophisticated bridal heels with a sparkling crystal ankle strap.",
+    "price": 250,
+    "details": "Luxurious wedding heels featuring elegant crystal decorations around the ankle for a glamorous bridal look.",
+    "features": [
+      "Crystal ankle strap",
+      "Elegant high heel",
+      "Luxury design"
+    ]
+  },
+  {
+    "id": 25,
+    "image": "shop/accessories/accessory5.jpg",
+    "title": "Princess Drop Earrings",
+    "category": "Accessories",
+    "description": "Elegant drop earrings with sparkling crystal details.",
+    "price": 85,
+    "details": "Sophisticated bridal earrings featuring a beautiful drop design that adds a graceful touch to the bridal look.",
+    "features": [
+      "Drop earring design",
+      "Sparkling crystals",
+      "Princess-inspired style"
+    ]
+  },
+  {
+    "id": 45,
+    "image": "shop/invitations/invitation5.jpg",
+    "title": "Floral Acrylic Invitation",
+    "category": "Wedding Invitations",
+    "description": "A modern acrylic wedding invitation with delicate floral details.",
+    "price": 65,
+    "details": "A beautiful transparent acrylic invitation featuring romantic floral decorations and an elegant green envelope.",
+    "features": [
+      "Transparent acrylic design",
+      "Floral decorations",
+      "Elegant green envelope"
+    ]
+  },
+  {
+    "id": 35,
+    "image": "shop/veils/veil5.jpg",
+    "title": "Luxury Crystal Veil",
+    "category": "Veils",
+    "description": "A glamorous bridal veil with sparkling decorative details.",
+    "price": 320,
+    "details": "A luxurious wedding veil featuring sparkling embellishments and an elegant long train for a sophisticated bridal look.",
+    "features": [
+      "Sparkling embellishments",
+      "Long bridal train",
+      "Luxury design"
+    ]
+  },
+  {
+    "id": 55,
+    "image": "shop/tiaras/tiara5.jpg",
+    "title": "Silver Blossom Hair Comb",
+    "category": "Tiaras & Hair Accessories",
+    "description": "An elegant silver-tone hair comb with delicate floral details.",
+    "price": 85,
+    "details": "A beautiful bridal hair comb inspired by natural flowers, designed to complement sophisticated wedding updos.",
+    "features": [
+      "Floral-inspired design",
+      "Silver-tone details",
+      "Suitable for bridal updos"
+    ]
+  },
+  {
+    "id": 6,
+    "image": "shop/dresses/dress6.jpg",
+    "title": "Imperial Lace Gown",
+    "category": "Wedding Dresses",
+    "description": "A royal bridal gown featuring luxurious lace details.",
+    "price": 1750,
+    "details": "A majestic wedding gown with beautiful lace detailing, designed for brides seeking a timeless and luxurious appearance.",
+    "features": [
+      "Luxurious lace",
+      "Royal bridal style",
+      "Timeless design"
+    ]
+  },
+  {
+    "id": 16,
+    "image": "shop/shoes/shoe6.jpg",
+    "title": "Princess Bow Heels",
+    "category": "Shoes",
+    "description": "Elegant princess-style heels with decorative bows.",
+    "price": 230,
+    "details": "A beautiful pair of bridal heels featuring dramatic bows and sparkling decorative details.",
+    "features": [
+      "Decorative bows",
+      "Sparkling details",
+      "Princess-inspired design"
+    ]
+  },
+  {
+    "id": 26,
+    "image": "shop/accessories/accessory6.jpg",
+    "title": "Royal Pearl Bracelet",
+    "category": "Accessories",
+    "description": "A beautiful layered pearl bracelet for an elegant bride.",
+    "price": 95,
+    "details": "A timeless bridal bracelet featuring multiple rows of pearl details for a classic and sophisticated appearance.",
+    "features": [
+      "Layered pearl design",
+      "Classic bridal style",
+      "Elegant decorative details"
+    ]
+  },
+  {
+    "id": 46,
+    "image": "shop/invitations/invitation6.jpg",
+    "title": "Golden Botanical Invitation",
+    "category": "Wedding Invitations",
+    "description": "A timeless wedding invitation with golden botanical patterns.",
+    "price": 40,
+    "details": "An elegant wedding invitation inspired by natural leaves and branches, combining golden decorative details with a classic design.",
+    "features": [
+      "Botanical patterns",
+      "Golden details",
+      "Classic wedding style"
+    ]
+  },
+  {
+    "id": 36,
+    "image": "shop/veils/veil6.jpg",
+    "title": "Classic Double Layer Veil",
+    "category": "Veils",
+    "description": "A timeless bridal veil with two beautiful layers.",
+    "price": 95,
+    "details": "A classic wedding veil featuring two layers of soft tulle, including a front layer that can cover the face.",
+    "features": [
+      "Double-layer design",
+      "Soft tulle",
+      "Classic face-covering layer"
+    ]
+  },
+  {
+    "id": 56,
+    "image": "shop/tiaras/tiara6.jpg",
+    "title": "Royal Teardrop Tiara",
+    "category": "Tiaras & Hair Accessories",
+    "description": "A luxurious bridal tiara featuring sparkling teardrop crystals.",
+    "price": 195,
+    "details": "A sophisticated royal-inspired tiara featuring elegant pear-shaped crystals arranged in a graceful and luxurious design.",
+    "features": [
+      "Teardrop crystal design",
+      "Sparkling decorative details",
+      "Royal bridal style"
+    ]
+  },
+  {
+    "id": 7,
+    "image": "shop/dresses/dress7.jpg",
+    "title": "Fairytale Bridal Dress",
+    "category": "Wedding Dresses",
+    "description": "A dreamy wedding dress inspired by fairytale princesses.",
+    "price": 1350,
+    "details": "A romantic princess-inspired wedding gown with a beautiful full skirt, creating a magical bridal appearance.",
+    "features": [
+      "Full bridal skirt",
+      "Fairytale-inspired design",
+      "Romantic silhouette"
+    ]
+  },
+  {
+    "id": 17,
+    "image": "shop/shoes/shoe7.jpg",
+    "title": "Luxury Pearl Sandals",
+    "category": "Shoes",
+    "description": "Luxurious bridal sandals decorated with beautiful pearls.",
+    "price": 280,
+    "details": "Elegant open-toe wedding sandals featuring decorative pearls and a sophisticated bridal silhouette.",
+    "features": [
+      "Pearl embellishments",
+      "Open-toe design",
+      "Elegant high heel"
+    ]
+  },
+  {
+    "id": 27,
+    "image": "shop/accessories/accessory7.jpg",
+    "title": "Silver Leaf Bracelet",
+    "category": "Accessories",
+    "description": "A graceful silver-tone bracelet with sparkling leaf details.",
+    "price": 75,
+    "details": "An elegant bridal bracelet inspired by natural leaves and decorated with beautiful sparkling stones.",
+    "features": [
+      "Leaf-inspired design",
+      "Silver-tone finish",
+      "Sparkling decorative stones"
+    ]
+  },
+  {
+    "id": 47,
+    "image": "shop/invitations/invitation7.jpg",
+    "title": "Elegant Lace Invitation",
+    "category": "Wedding Invitations",
+    "description": "A romantic wedding invitation with delicate lace-inspired details.",
+    "price": 50,
+    "details": "A graceful ivory wedding invitation featuring beautiful laser-cut patterns and an elegant satin ribbon.",
+    "features": [
+      "Laser-cut lace design",
+      "Satin ribbon",
+      "Elegant ivory color"
+    ]
+  },
+  {
+    "id": 37,
+    "image": "shop/veils/veil7.jpg",
+    "title": "Satin Ribbon Veil",
+    "category": "Veils",
+    "description": "An elegant bridal veil with delicate satin ribbon details.",
+    "price": 85,
+    "details": "A graceful wedding veil featuring satin ribbon accents for a simple and romantic bridal appearance.",
+    "features": [
+      "Satin ribbon details",
+      "Lightweight design",
+      "Elegant bridal style"
+    ]
+  },
+  {
+    "id": 57,
+    "image": "shop/tiaras/tiara7.jpg",
+    "title": "Golden Pearl Hairpiece",
+    "category": "Tiaras & Hair Accessories",
+    "description": "A beautiful golden hair accessory with pearl and crystal details.",
+    "price": 95,
+    "details": "An elegant bridal hairpiece combining golden botanical details with delicate pearls and sparkling embellishments.",
+    "features": [
+      "Golden botanical design",
+      "Pearl details",
+      "Crystal embellishments"
+    ]
+  },
+  {
+    "id": 8,
+    "image": "shop/dresses/dress8.jpg",
+    "title": "Classic Royal Gown",
+    "category": "Wedding Dresses",
+    "description": "A timeless wedding dress with a classic royal design.",
+    "price": 1100,
+    "details": "A graceful bridal gown inspired by classic royal weddings, offering an elegant and sophisticated appearance.",
+    "features": [
+      "Classic bridal design",
+      "Royal silhouette",
+      "Timeless elegance"
+    ]
+  },
+  {
+    "id": 18,
+    "image": "shop/shoes/shoe8.jpg",
+    "title": "Crystal Slingback Heels",
+    "category": "Shoes",
+    "description": "Elegant slingback bridal heels with sparkling crystal straps.",
+    "price": 190,
+    "details": "A sophisticated bridal shoe featuring beautiful crystal embellishments and an elegant slingback design.",
+    "features": [
+      "Crystal embellishments",
+      "Slingback strap",
+      "Sophisticated bridal style"
+    ]
+  },
+  {
+    "id": 28,
+    "image": "shop/accessories/accessory8.jpg",
+    "title": "Luxury Pearl Choker",
+    "category": "Accessories",
+    "description": "A luxurious layered bridal necklace with pearls and crystals.",
+    "price": 160,
+    "details": "A sophisticated layered choker combining elegant pearl details with sparkling crystals for a romantic bridal appearance.",
+    "features": [
+      "Layered necklace design",
+      "Pearl details",
+      "Crystal embellishments"
+    ]
+  },
+  {
+    "id": 48,
+    "image": "shop/invitations/invitation8.jpg",
+    "title": "Midnight Royal Invitation",
+    "category": "Wedding Invitations",
+    "description": "A sophisticated navy blue invitation with luxurious gold details.",
+    "price": 55,
+    "details": "A royal-inspired wedding invitation combining rich navy blue tones with beautiful golden lettering for an elegant celebration.",
+    "features": [
+      "Navy blue color",
+      "Golden lettering",
+      "Sophisticated royal design"
+    ]
+  },
+  {
+    "id": 38,
+    "image": "shop/veils/veil8.jpg",
+    "title": "Delicate Lace Veil",
+    "category": "Veils",
+    "description": "A sophisticated bridal veil with delicate beaded lace edges.",
+    "price": 175,
+    "details": "A beautiful chapel-length wedding veil featuring delicate lace borders and elegant decorative beadwork.",
+    "features": [
+      "Chapel-length design",
+      "Delicate lace edges",
+      "Decorative beadwork"
+    ]
+  },
+  {
+    "id": 58,
+    "image": "shop/tiaras/tiara8.jpg",
+    "title": "Glamorous Pearl Headband",
+    "category": "Tiaras & Hair Accessories",
+    "description": "A glamorous bridal headband with luxurious pearl details.",
+    "price": 135,
+    "details": "A sophisticated bridal headband featuring decorative pearls and sparkling accents for a refined and luxurious wedding appearance.",
+    "features": [
+      "Decorative pearl details",
+      "Sparkling accents",
+      "Luxury bridal style"
+    ]
+  },
+  {
+    "id": 9,
+    "image": "shop/dresses/dress9.jpg",
+    "title": "Duchess Wedding Dress",
+    "category": "Wedding Dresses",
+    "description": "A sophisticated bridal dress with delicate lace details.",
+    "price": 1650,
+    "details": "An elegant duchess-inspired wedding gown featuring intricate lace details and a graceful bridal design.",
+    "features": [
+      "Intricate lace details",
+      "Elegant bridal style",
+      "Sophisticated design"
+    ]
+  },
+  {
+    "id": 19,
+    "image": "shop/shoes/shoe9.jpg",
+    "title": "Pearl Blossom Heels",
+    "category": "Shoes",
+    "description": "Beautiful bridal heels with floral decorations and pearl details.",
+    "price": 175,
+    "details": "Romantic ivory wedding heels decorated with three-dimensional flowers, luminous pearls and delicate beads.",
+    "features": [
+      "Three-dimensional flowers",
+      "Pearl embellishments",
+      "Decorative ivory beads"
+    ]
+  },
+  {
+    "id": 29,
+    "image": "shop/accessories/accessory9.jpg",
+    "title": "Classic Crystal Necklace",
+    "category": "Accessories",
+    "description": "A timeless crystal necklace for a sophisticated bridal look.",
+    "price": 135,
+    "details": "A beautiful bridal necklace featuring sparkling crystal details arranged in an elegant and timeless design.",
+    "features": [
+      "Sparkling crystals",
+      "Classic necklace design",
+      "Elegant bridal style"
+    ]
+  },
+  {
+    "id": 49,
+    "image": "shop/invitations/invitation9.jpg",
+    "title": "Burgundy Romance Invitation",
+    "category": "Wedding Invitations",
+    "description": "A luxurious burgundy wedding invitation with romantic details.",
+    "price": 60,
+    "details": "An elegant wedding invitation featuring rich burgundy tones and beautiful golden decorative details for a romantic celebration.",
+    "features": [
+      "Rich burgundy color",
+      "Golden details",
+      "Romantic wedding design"
+    ]
+  },
+  {
+    "id": 39,
+    "image": "shop/veils/veil9.jpg",
+    "title": "Imperial Embroidered Veil",
+    "category": "Veils",
+    "description": "A magnificent royal bridal veil with luxurious embroidery.",
+    "price": 280,
+    "details": "A royal-inspired wedding veil featuring beautiful embroidery and a dramatic flowing train for an unforgettable bridal look.",
+    "features": [
+      "Elegant embroidery",
+      "Long flowing train",
+      "Royal-inspired design"
+    ]
+  },
+  {
+    "id": 59,
+    "image": "shop/tiaras/tiara9.jpg",
+    "title": "Diamond Hair Vine",
+    "category": "Tiaras & Hair Accessories",
+    "description": "An elegant crystal hair vine for romantic bridal hairstyles.",
+    "price": 120,
+    "details": "A graceful bridal hair vine featuring diamond-inspired decorative stones arranged in a flowing design that complements loose waves and elegant hairstyles.",
+    "features": [
+      "Flowing hair vine design",
+      "Sparkling decorative stones",
+      "Romantic bridal style"
+    ]
+  },
+  {
+    "id": 10,
+    "image": "shop/dresses/dress10.jpg",
+    "title": "Romantic Princess Dress",
+    "category": "Wedding Dresses",
+    "description": "A romantic bridal gown with an elegant princess silhouette.",
+    "price": 1450,
+    "details": "A dreamy wedding dress combining romantic decorative details with a beautiful princess-inspired silhouette.",
+    "features": [
+      "Princess-inspired silhouette",
+      "Romantic detailing",
+      "Elegant bridal design"
+    ]
+  },
+  {
+    "id": 20,
+    "image": "shop/shoes/shoe10.jpg",
+    "title": "Cinderella Crystal Flats",
+    "category": "Shoes",
+    "description": "Elegant flat bridal shoes with sparkling crystal details.",
+    "price": 95,
+    "details": "Beautiful fairytale-inspired bridal flats featuring sparkling decorative crystals and a graceful design.",
+    "features": [
+      "Flat sole",
+      "Sparkling crystal details",
+      "Fairytale-inspired style"
+    ]
+  },
+  {
+    "id": 30,
+    "image": "shop/accessories/accessory10.jpg",
+    "title": "Elegant Pearl Earrings",
+    "category": "Accessories",
+    "description": "Romantic pearl earrings with delicate crystal accents.",
+    "price": 65,
+    "details": "Graceful bridal earrings combining luminous pearl drops with sparkling decorative stones for a refined wedding look.",
+    "features": [
+      "Pearl drop design",
+      "Crystal accents",
+      "Romantic bridal style"
+    ]
+  },
+  {
+    "id": 50,
+    "image": "shop/invitations/invitation10.jpg",
+    "title": "Arabian Elegance Invitation",
+    "category": "Wedding Invitations",
+    "description": "A refined wedding invitation inspired by elegant Arabic calligraphy.",
+    "price": 70,
+    "details": "A beautiful wedding invitation combining traditional Arabic calligraphy with sophisticated decorative details and an elegant modern design.",
+    "features": [
+      "Arabic calligraphy",
+      "Elegant decorative details",
+      "Arabian-inspired design"
+    ]
+  },
+  {
+    "id": 40,
+    "image": "shop/veils/veil10.jpg",
+    "title": "Elegant Italian Tulle Veil",
+    "category": "Veils",
+    "description": "A refined bridal veil with soft tulle and narrow lace trim.",
+    "price": 145,
+    "details": "An elegant single-layer bridal veil with soft Italian-style tulle and delicate lace edging for a timeless wedding appearance.",
+    "features": [
+      "Single-layer design",
+      "Soft tulle",
+      "Narrow lace trim"
+    ]
+  },
+  {
+    "id": 60,
+    "image": "shop/tiaras/tiara10.jpg",
+    "title": "Imperial Crystal Hairpiece",
+    "category": "Tiaras & Hair Accessories",
+    "description": "A luxurious crystal hairpiece for a sophisticated bridal hairstyle.",
+    "price": 165,
+    "details": "An elegant decorative bridal hairpiece designed to enhance the back of a wedding hairstyle with beautiful sparkling crystal details.",
+    "features": [
+      "Luxurious crystal details",
+      "Decorative back hairpiece",
+      "Sophisticated bridal design"
+    ]
+  }
+]
