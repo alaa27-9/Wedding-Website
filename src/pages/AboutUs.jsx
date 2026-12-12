@@ -1,16 +1,41 @@
 import Hero from "../components/Hero.jsx";
 import AboutStory from "../components/AboutStory.jsx";
+import OurTeam from "../components/OurTeam.jsx";
 
 import hero from "../assets/about/hero.jpg";
 import story from "../assets/about/story.jpg";
-
 import promise from "../assets/about/promise.jpg";
 
 function AboutUs() {
 
+    const features = [
+        {
+            id: 1,
+            title: "Made with Love",
+            description: "Every detail is designed with care and passion."
+        },
+        {
+            id: 2,
+            title: "Creative Ideas",
+            description: "Discover beautiful ideas for your special day."
+        },
+        {
+            id: 3,
+            title: "Easy Planning",
+            description: "Make your wedding journey simple and enjoyable."
+        },
+        {
+            id: 4,
+            title: "All in One Place",
+            description: "Everything you need for your wedding, together."
+        }
+    ];
+
     return (
 
         <main className="bg-pink-50 min-h-screen">
+
+            {/* Hero */}
 
             <Hero
                 image={hero}
@@ -20,6 +45,8 @@ function AboutUs() {
                 buttonText="Discover Our Story"
                 link="#story"
             />
+
+            {/* Our Story */}
 
             <AboutStory image={story} />
 
@@ -72,118 +99,95 @@ function AboutUs() {
 
             </section>
 
-            {/* why choose us */}
-            
+            {/* Why Choose Us */}
 
-<section className="bg-pink-50 py-16 px-6">
+            <section className="bg-pink-50 py-16 px-6">
 
-    <div className="max-w-7xl mx-auto text-center">
+                <div className="max-w-7xl mx-auto text-center">
 
-        <p className="text-pink-900 text-lg tracking-widest">
-            WHAT MAKES US DIFFERENT
-        </p>
+                    <p className="text-pink-900 text-lg tracking-widest">
+                        WHAT MAKES US DIFFERENT
+                    </p>
 
-        <h2 className="text-4xl font-serif text-pink-900 mt-4">
-            Why Choose Us?
-        </h2>
+                    <h2 className="text-4xl font-serif text-pink-900 mt-4">
+                        Why Choose Us?
+                    </h2>
 
-        <div className="flex flex-col lg:flex-row gap-10 mt-12">
+                    <div className="flex flex-col lg:flex-row gap-10 mt-12">
 
-            <div className="flex-1">
-                <h3 className="text-2xl font-serif text-pink-900">
-                    Made with Love
-                </h3>
+                        {features.map((feature) => (
 
-                <p className="text-gray-600 text-lg mt-4">
-                    Every detail is designed with care and passion.
-                </p>
-            </div>
+                            <div key={feature.id} className="flex-1">
 
-            <div className="flex-1">
-                <h3 className="text-2xl font-serif text-pink-900">
-                    Creative Ideas
-                </h3>
+                                <h3 className="text-2xl font-serif text-pink-900">
+                                    {feature.title}
+                                </h3>
 
-                <p className="text-gray-600 text-lg mt-4">
-                    Discover beautiful ideas for your special day.
-                </p>
-            </div>
+                                <p className="text-gray-600 text-lg mt-4">
+                                    {feature.description}
+                                </p>
 
-            <div className="flex-1">
-                <h3 className="text-2xl font-serif text-pink-900">
-                    Easy Planning
-                </h3>
+                            </div>
 
-                <p className="text-gray-600 text-lg mt-4">
-                    Make your wedding journey simple and enjoyable.
-                </p>
-            </div>
+                        ))}
 
-            <div className="flex-1">
-                <h3 className="text-2xl font-serif text-pink-900">
-                    All in One Place
-                </h3>
+                    </div>
 
-                <p className="text-gray-600 text-lg mt-4">
-                    Everything you need for your wedding, together.
-                </p>
-               </div>
+                </div>
 
-             </div>
+            </section>
 
-         </div>
+            {/* Our Promise */}
 
-        </section>
+            <section className="bg-white px-6 md:px-12 py-16">
 
-        {/* our promise*/}
+                <div className="flex flex-col md:flex-row gap-12 items-center">
 
-        {/* Our Promise */}
+                    <div className="flex-1">
 
-<section className="bg-white px-6 md:px-12 py-16">
+                        <p className="text-pink-900 text-lg uppercase tracking-widest">
+                            Our Promise
+                        </p>
 
-    <div className="flex flex-col md:flex-row gap-12 items-center">
+                        <h2 className="text-4xl md:text-5xl font-serif text-pink-900 mt-4">
+                            Your Happiness, Our Inspiration
+                        </h2>
 
-        <div className="flex-1">
+                        <p className="text-gray-600 text-xl mt-6 leading-relaxed">
+                            We believe that every love story deserves a beautiful
+                            celebration that reflects the dreams and personality
+                            of each couple.
+                        </p>
 
-            <p className="text-pink-900 text-lg uppercase tracking-widest">
-                Our Promise
-            </p>
+                        <p className="text-gray-600 text-xl mt-5 leading-relaxed">
+                            Our goal is to make your wedding planning journey
+                            easier by bringing creative ideas, beautiful details
+                            and helpful inspiration together in one place.
+                        </p>
 
-            <h2 className="text-4xl md:text-5xl font-serif text-pink-900 mt-4">
-                Your Happiness, Our Inspiration
-            </h2>
+                        <p className="text-pink-900 text-lg mt-5 font-serif">
+                            Because every love story deserves a memorable beginning.
+                        </p>
 
-            <p className="text-gray-600 text-xl mt-6 leading-relaxed">
-                We believe that every love story deserves a beautiful
-                celebration that reflects the dreams and personality
-                of each couple.
-            </p>
+                    </div>
 
-            <p className="text-gray-600 text-xl mt-5 leading-relaxed">
-                Our goal is to make your wedding planning journey
-                easier by bringing creative ideas, beautiful details
-                and helpful inspiration together in one place.
-            </p>
+                    <div className="flex-1 w-full">
 
-            <p className="text-pink-900 text-lg mt-5 font-serif">
-                Because every love story deserves a memorable beginning.
-            </p>
+                        <img
+                            src={promise}
+                            alt="Wedding Couple"
+                            className="w-full h-[300px] md:h-[380px] object-cover rounded-lg"
+                        />
 
-        </div>
+                    </div>
 
-        <div className="flex-1 w-full">
+                </div>
 
-            <img
-                src={promise}
-                alt="Wedding Couple"
-                className="w-full h-[300px] md:h-[380px] object-cover rounded-lg"
-            />
+            </section>
 
-        </div>
+            {/* Meet Our Team */}
 
-      </div>
-
-     </section>
+            <OurTeam />
 
         </main>
 
