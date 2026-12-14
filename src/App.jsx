@@ -13,7 +13,7 @@ import PlanningTools from './continers/planningTools.jsx'
 import Dashboard from './continers/Dashbord.jsx'
 import Guests from './pages/Guests.jsx'
 import Vendors from './pages/Vendors.jsx'
-
+import BudgetTracker from './pages/BudgetTracker.jsx'
 function SiteLayout() {
   return (
     <div id="top" className="flex min-h-screen flex-col">
@@ -46,6 +46,7 @@ function App() {
             <Route path="/dashboard" element={<Dashboard />} />
              <Route path="/guests-list" element={<Guests />} />
              <Route path="/vendors" element={<Vendors />} />
+             <Route path="/budget-tracker" element={<BudgetTracker />} />
           </Route>
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
