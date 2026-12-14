@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
- function AddTaskForm({ onAdd, onClose }) {
+ function AddNewTask({ onAdd, onClose }) {
   const [title, setTitle] = useState('');
   const [category, setCategory] = useState('Venue & Ceremony');
   const [priority, setPriority] = useState('Medium');
@@ -33,4 +33,4 @@ import { useState } from 'react';
     </form>
   );
 }
-export default AddTaskForm;
+export default AddNewTask;

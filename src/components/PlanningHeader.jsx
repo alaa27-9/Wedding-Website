@@ -1,4 +1,4 @@
-import  AddNewTask from './AddNewTask';
+
 
 function PlanningTitle({ onAddClick }) {
   return (
@@ -19,7 +19,7 @@ function PlanningTitle({ onAddClick }) {
   );
 }
 export default PlanningTitle;
-// don't forget to install tailwind  && make a style of all elements here .
+
 
 
 
