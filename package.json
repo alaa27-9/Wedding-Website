@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "server:dashboard": "json-server dashboard-db.json --port 3000",
+    "server:planning": "json-server planning-db.json --port 3001",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
