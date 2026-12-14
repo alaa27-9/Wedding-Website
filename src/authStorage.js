@@ -14,7 +14,11 @@ export function saveUserSession(user, token, rememberMe) {
   storage.setItem('token', token)
   storage.setItem(
     'userInfo',
-    JSON.stringify({ uid: user.uid, email: user.email }),
+    JSON.stringify({
+      uid: user.uid,
+      email: user.email,
+      displayName: user.displayName || '',
+    }),
   )
 }
 

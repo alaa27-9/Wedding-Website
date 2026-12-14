@@ -72,20 +72,6 @@ function WeddingChecklist() {
 
   return (
     <main className="min-h-screen bg-[#fffdf9] text-[#343034]">
-      <header className="sticky top-0 z-20 border-b border-[#eee5e2] bg-[#fffdf9]/95">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4 md:px-8">
-          <a href="/" className="font-serif text-2xl text-[#8b5868] md:text-3xl">
-            Perfect
-          </a>
-          <nav className="flex items-center gap-5 text-sm">
-            <a href="/" className="text-[#655e60] transition hover:text-[#8b5868]">
-              Home
-            </a>
-            <span className="hidden text-[#8b5868] sm:inline">Wedding Checklist</span>
-          </nav>
-        </div>
-      </header>
-
       <section className="bg-[#f7e9ec] px-5 py-10 md:px-8 md:py-14">
         <div className="mx-auto max-w-7xl">
           <div className="grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">

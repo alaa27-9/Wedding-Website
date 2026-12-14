@@ -1,3 +1,9 @@
+import { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
+import { signOut } from 'firebase/auth'
+import { auth } from '../firebase.js'
+import { clearUserSession, getSavedUser, hasSavedSession } from '../authStorage.js'
+
 const tools = [
   {
     number: '01',
@@ -87,6 +93,28 @@ const testimonials = [
 ]
 
 export function Header() {
+  const navigate = useNavigate()
+  const [signedInUser, setSignedInUser] = useState(() =>
+    hasSavedSession() ? getSavedUser() : null,
+  )
+
+  async function handleLogout() {
+    try {
+      if (auth) await signOut(auth)
+    } catch (logoutError) {
+      console.error('Could not sign out from Firebase', logoutError)
+    } finally {
+      clearUserSession()
+      setSignedInUser(null)
+      navigate('/')
+    }
+  }
+
+  const accountInitial = (signedInUser?.displayName || signedInUser?.email || 'U')
+    .trim()
+    .charAt(0)
+    .toUpperCase()
+
   return (
     <header className="sticky top-0 z-20 border-b border-[#eee5e2] bg-[#fffdf9]/95">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-6 py-4">
@@ -100,6 +128,7 @@ export function Header() {
         <nav className="hidden min-w-0 flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[10px] md:flex xl:gap-x-4 xl:text-xs">
           <a href="/#home" className="hover:text-[#8b5868]">Home</a>
           <a href="/planning-tools" className="hover:text-[#8b5868]">Planning Tools</a>
+          <a href="/checklist" className="hover:text-[#8b5868]">Checklist</a>
           <a href="/inspiration" className="hover:text-[#8b5868]">Inspiration</a>
           <a href="/real-weddings" className="hover:text-[#8b5868]">Real Weddings</a>
           <a href="/wedding-shop" className="hover:text-[#8b5868]">Wedding Shop</a>
@@ -107,15 +136,36 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2 text-sm">
-          <a href="/login" className="rounded-full px-4 py-2 hover:text-[#8b5868]">
-            Login
-          </a>
-          <a
-            href="/signup"
-            className="rounded-full bg-[#343034] px-5 py-2.5 text-white transition hover:bg-[#8b5868]"
-          >
-            Sign Up
-          </a>
+          {signedInUser ? (
+            <>
+              <span
+                aria-label={`Logged in${signedInUser.displayName ? ` as ${signedInUser.displayName}` : ''}`}
+                title={signedInUser.displayName || signedInUser.email || 'Logged in'}
+                className="flex h-9 w-9 items-center justify-center rounded-full bg-[#f1dce0] font-semibold text-[#8b5868]"
+              >
+                {accountInitial}
+              </span>
+              <button
+                type="button"
+                onClick={handleLogout}
+                className="rounded-full bg-[#343034] px-5 py-2.5 text-white transition hover:bg-[#8b5868]"
+              >
+                Log out
+              </button>
+            </>
+          ) : (
+            <>
+              <a href="/login" className="rounded-full px-4 py-2 hover:text-[#8b5868]">
+                Login
+              </a>
+              <a
+                href="/signup"
+                className="rounded-full bg-[#343034] px-5 py-2.5 text-white transition hover:bg-[#8b5868]"
+              >
+                Sign Up
+              </a>
+            </>
+          )}
         </div>
       </div>
     </header>

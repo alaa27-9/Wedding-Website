@@ -31,8 +31,8 @@ function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
-        <Route path="/checklist" element={<WeddingChecklist />} />
         <Route element={<SiteLayout />}>
+          <Route path="/checklist" element={<WeddingChecklist />} />
           <Route path="/about-us" element={<AboutUs />} />
           <Route path="/inspiration" element={<Inspiration />} />
           <Route path="/real-weddings" element={<RealWeddings />} />
