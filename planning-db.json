@@ -1,0 +1,37 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Confirm the ceremony venue",
+      "description": "Review the contract and confirm setup details.",
+      "category": "Venue & Ceremony",
+      "priority": "High",
+      "dueText": "Due this week",
+      "timeline": "9–12 months before",
+      "assigned": "B",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "title": "Choose a photographer",
+      "description": "Compare portfolios and confirm availability.",
+      "category": "Photography & Video",
+      "priority": "Medium",
+      "dueText": "Upcoming",
+      "timeline": "6–9 months before",
+      "assigned": "P",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "title": "Approve invitation wording",
+      "description": "Check names, date, venue, and RSVP details.",
+      "category": "Invitations & Paper",
+      "priority": "Low",
+      "dueText": "Completed",
+      "timeline": "4–6 months before",
+      "assigned": "B",
+      "completed": true
+    }
+  ]
+}

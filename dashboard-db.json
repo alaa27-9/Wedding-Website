@@ -1,0 +1,68 @@
+{
+  "dashboard": {
+    "bride": "Bushra",
+    "groom": "Your Partner",
+    "daysUntilWedding": 142,
+    "weddingDate": "October 18, 2027",
+    "venue": "Garden celebration",
+    "completion": 68,
+    "completedMilestones": 12,
+    "totalMilestones": 18
+  },
+  "summary": {
+    "budgetSpent": 34950,
+    "budgetTotal": 50000,
+    "guestConfirmed": 128,
+    "guestTotal": 145,
+    "vendorsConfirmed": 7,
+    "vendorsTotal": 9,
+    "nextMilestoneDays": 8,
+    "nextMilestoneName": "Finalize table arrangements"
+  },
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Confirm the ceremony venue",
+      "description": "Review the final venue details and agreement.",
+      "due": "Due this week",
+      "assigned": "B",
+      "done": false
+    },
+    {
+      "id": "2",
+      "title": "Approve invitation design",
+      "description": "Choose the final invitation layout.",
+      "due": "Next week",
+      "assigned": "P",
+      "done": true
+    }
+  ],
+  "seating": {
+    "tables": 12,
+    "seated": 110,
+    "totalGuests": 145,
+    "dietary": [
+      { "name": "Vegetarian", "count": 8 },
+      { "name": "Gluten free", "count": 4 }
+    ]
+  },
+  "budgetItems": [
+    { "name": "Venue & Catering", "spent": 18500, "total": 25000, "note": "Deposit paid" },
+    { "name": "Photography", "spent": 3200, "total": 5000, "note": "Contract confirmed" },
+    { "name": "Flowers & Decor", "spent": 1800, "total": 4000, "note": "Final choices pending" }
+  ],
+  "vendors": [
+    { "id": "1", "initials": "MF", "name": "Mia Flowers", "role": "Florist", "status": "Confirmed" },
+    { "id": "2", "initials": "JP", "name": "Jordan Photo", "role": "Photographer", "status": "Awaiting reply" }
+  ],
+  "milestones": [
+    { "id": "1", "title": "Confirm guest count", "date": "June 10", "description": "Send the final count to the venue.", "time": "10:00 AM", "place": "Online" },
+    { "id": "2", "title": "Floral consultation", "date": "June 18", "description": "Review bouquets and table arrangements.", "time": "2:00 PM", "place": "Flower studio" }
+  ],
+  "concierge": {
+    "title": "A note for your planning week",
+    "message": "Confirm the guest count before finalizing the seating plan.",
+    "author": "Planning Team",
+    "role": "Wedding support"
+  }
+}
