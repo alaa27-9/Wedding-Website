@@ -61,7 +61,7 @@ function ShopCategories({ onSelectCategory }) {
                             className="w-full aspect-square object-cover"
                         />
 
-                        <h3 className="text-pink-900 font-medium p-4 w-full text-center flex-1 flex items-center justify-center">
+                        <h3 className="flex w-full flex-1 items-center justify-center p-4 text-center font-medium text-[#8b5868]">
                             {item.name}
                         </h3>
 

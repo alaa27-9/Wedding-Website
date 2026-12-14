@@ -13,7 +13,7 @@ function ProductDetails({ product, onClose }) {
                 <button
                     onClick={onClose}
                     aria-label="Close product details"
-                    className="absolute top-3 right-4 text-3xl text-pink-900 cursor-pointer"
+                    className="absolute right-4 top-3 cursor-pointer text-3xl text-[#8b5868]"
                 >
                     &times;
                 </button>
@@ -71,14 +71,14 @@ function ProductDetails({ product, onClose }) {
 
                     <button
                         onClick={onClose}
-                        className="border border-pink-900 text-pink-900 rounded-full px-6 py-3 flex-1 hover:bg-pink-50 cursor-pointer"
+                        className="flex-1 cursor-pointer rounded-full border border-[#c58f9e] px-6 py-3 text-[#8b5868] transition hover:bg-[#f7e9ec]"
                     >
                         Close
                     </button>
 
                     <button
                         disabled
-                        className="bg-pink-900 text-white rounded-full px-6 py-3 flex-1 opacity-60 cursor-not-allowed"
+                        className="flex-1 cursor-not-allowed rounded-full bg-[#343034] px-6 py-3 text-white opacity-60"
                     >
                         Add to Cart
                     </button>

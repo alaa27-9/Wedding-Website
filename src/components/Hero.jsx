@@ -25,7 +25,7 @@ function Hero({ image, subtitle, title, description, buttonText, link }) {
 
                 <a
                     href={link}
-                    className="inline-block bg-pink-900 text-white px-6 py-3 rounded-full mt-6 hover:bg-pink-800"
+                    className="mt-6 inline-block rounded-full bg-[#c58f9e] px-6 py-3 text-white transition hover:bg-[#a96f80]"
                 >
                     {buttonText}
                 </a>

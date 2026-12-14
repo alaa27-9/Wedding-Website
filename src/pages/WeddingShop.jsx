@@ -153,7 +153,7 @@ function WeddingShop() {
 
                     <button
                         onClick={resetFilters}
-                        className="border border-pink-900 bg-white text-pink-900 rounded-full px-5 py-2 hover:bg-pink-900 hover:text-white cursor-pointer"
+                        className="cursor-pointer rounded-full border border-[#c58f9e] bg-white px-5 py-2 text-[#8b5868] transition hover:bg-[#343034] hover:text-white"
                     >
                         Reset Filters
                     </button>
