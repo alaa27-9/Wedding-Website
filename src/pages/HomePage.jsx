@@ -11,21 +11,21 @@ const tools = [
     title: 'Guest List & RSVPs',
     text: 'Bring your guests, invitations, and responses together in one place.',
     label: 'GUESTS & RSVP',
-    link: '/guest-list',
+    link: '/dashboard#guest-list',
   },
   {
     number: '03',
     title: 'Budget Tracker',
     text: 'See your spending clearly and keep your plans within your budget.',
     label: 'BUDGET PLANNING',
-    link: '/budget-tracker',
+    link: '/dashboard#budget-tracker',
   },
   {
     number: '04',
     title: 'Vendor Concierge',
     text: 'Explore photographers, venues, florists, and other wedding vendors.',
     label: 'CURATED VENDORS',
-    link: '/vendors',
+    link: '/dashboard#vendors',
   },
 ]
 
@@ -86,11 +86,11 @@ const testimonials = [
   },
 ]
 
-function Header() {
+export function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-[#eee5e2] bg-[#fffdf9]/95">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-6 py-4">
-        <a href="#home" className="font-serif text-2xl text-[#8b5868]">
+        <a href="/#home" className="font-serif text-2xl text-[#8b5868]">
           Perfect
           <span className="ml-2 block font-sans text-[9px] tracking-[0.3em] text-[#777073]">
             WEDDING PLANNER
@@ -98,8 +98,8 @@ function Header() {
         </a>
 
         <nav className="hidden min-w-0 flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[10px] md:flex xl:gap-x-4 xl:text-xs">
-          <a href="#home" className="hover:text-[#8b5868]">Home</a>
-          <a href="#tools" className="hover:text-[#8b5868]">Planning Tools</a>
+          <a href="/#home" className="hover:text-[#8b5868]">Home</a>
+          <a href="/planning-tools" className="hover:text-[#8b5868]">Planning Tools</a>
           <a href="/inspiration" className="hover:text-[#8b5868]">Inspiration</a>
           <a href="/real-weddings" className="hover:text-[#8b5868]">Real Weddings</a>
           <a href="/wedding-shop" className="hover:text-[#8b5868]">Wedding Shop</a>
@@ -412,7 +412,7 @@ function FinalInvitation() {
   )
 }
 
-function Footer() {
+export function Footer() {
   return (
     <footer className="bg-[#343034] px-6 py-12 text-white">
       <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-3">
@@ -428,9 +428,9 @@ function Footer() {
           <h3 className="font-serif text-lg">Planning Suite</h3>
           <div className="mt-4 grid gap-2 text-sm text-white/70">
             <a href="/checklist" className="hover:text-white">Wedding Checklist</a>
-            <a href="/guest-list" className="hover:text-white">Guest List</a>
-            <a href="/budget-tracker" className="hover:text-white">Budget Tracker</a>
-            <a href="/vendors" className="hover:text-white">Vendors</a>
+            <a href="/dashboard#guest-list" className="hover:text-white">Guest List</a>
+            <a href="/dashboard#budget-tracker" className="hover:text-white">Budget Tracker</a>
+            <a href="/dashboard#vendors" className="hover:text-white">Vendors</a>
           </div>
         </div>
 

@@ -1,1 +1,24 @@
 @import "tailwindcss";
+
+@layer base {
+  .planning-page {
+    background-color: #fff9fc;
+    color: #342c30;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+
+  .planning-page :is(button, input) {
+    font: inherit;
+  }
+
+  .planning-page #vendors {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@layer utilities {
+  .planning-page .text-wine { color: #895b6d; }
+  .planning-page .border-wine { border-color: #895b6d; }
+  .planning-page .bg-wine { background-color: #895b6d; }
+  .planning-page :is(.bg-blush, .hover\:bg-blush:hover) { background-color: #f8edf2; }
+}
