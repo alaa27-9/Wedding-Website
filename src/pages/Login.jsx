@@ -66,51 +66,49 @@ function Login() {
   }
 
   return (
-    <main className="min-h-screen bg-[#fffdf9] text-[#343034]">
-      <header className="border-b border-[#eee5e2] bg-[#fffdf9]">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <a href="/" className="font-serif text-2xl text-[#8b5868]">
-            Perfect
-          </a>
-          <a href="/" className="text-sm hover:text-[#8b5868]">
-            Back to home
-          </a>
-        </div>
-      </header>
+    <main className="min-h-screen overflow-hidden bg-[#fffdf9] text-[#343034]">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 md:px-8">
+        <a href="/" className="font-serif text-2xl text-[#8b5868] md:text-3xl">
+          Perfect
+        </a>
+        <a href="/" className="text-sm text-[#655e60] transition hover:text-[#8b5868]">
+          Back to home
+        </a>
+      </div>
 
-      <div className="mx-auto grid min-h-[calc(100vh-73px)] max-w-7xl items-center gap-10 px-6 py-10 lg:grid-cols-2 lg:gap-16">
-        <section className="relative hidden min-h-[620px] overflow-hidden rounded-3xl lg:block">
+      <div className="mx-auto grid max-w-7xl gap-5 px-4 pb-8 md:px-8 lg:min-h-[calc(100vh-88px)] lg:grid-cols-[1.05fr_0.95fr] lg:gap-8">
+        <section className="relative isolate min-h-[260px] overflow-hidden rounded-xl md:min-h-[330px] lg:min-h-[660px]">
           <img
             src={weddingImage}
             alt="Flowers at a wedding celebration"
-            className="absolute inset-0 h-full w-full object-cover"
+            className="absolute inset-0 -z-20 h-full w-full object-cover"
           />
-          <div className="absolute inset-0 bg-[#241c20]/50" />
-          <div className="absolute bottom-0 left-0 right-0 p-12 text-white">
-            <p className="text-xs font-semibold tracking-[0.25em] text-[#f1dce0]">
+          <div className="absolute inset-0 -z-10 bg-[#241c20]/45" />
+          <div className="absolute bottom-0 left-0 right-0 p-6 text-white md:p-10 lg:p-14">
+            <p className="text-[10px] font-semibold tracking-[0.28em] text-[#f1dce0] md:text-xs">
               YOUR DAY, YOUR WAY
             </p>
-            <h1 className="mt-5 max-w-lg font-serif text-5xl leading-tight">
-              Welcome back to your wedding plans.
+            <h1 className="mt-3 max-w-xl font-serif text-3xl leading-[1.08] md:mt-5 md:text-5xl lg:text-6xl">
+              Plan Your Dream Wedding <span className="block italic text-[#f1cbd3]">With Ease</span>
             </h1>
-            <p className="mt-5 max-w-md leading-7 text-white/85">
-              Sign in to keep your checklist, guests, and budget all in one place.
+            <p className="mt-4 max-w-md text-sm leading-6 text-white/90 md:mt-5 md:text-base md:leading-7">
+              Sign in to keep your wedding plans together in one lovely place.
             </p>
           </div>
         </section>
 
-        <section className="mx-auto w-full max-w-md py-8">
-          <p className="text-xs font-semibold tracking-[0.22em] text-[#8b5868]">
-            WELCOME BACK
-          </p>
-          <h2 className="mt-3 font-serif text-4xl">Log in to Perfect</h2>
-          <p className="mt-3 leading-6 text-[#777073]">
-            Pick up where you left off and keep planning your special day.
-          </p>
+        <section className="flex items-center justify-center rounded-xl border border-[#eee5e2] bg-[#fffdf9] px-5 py-9 md:px-10 md:py-12 lg:px-12">
+          <div className="w-full max-w-md">
+            <h2 className="mt-3 font-serif text-4xl leading-tight md:text-5xl">
+              Log in to Perfect
+            </h2>
+            <p className="mt-3 max-w-sm text-sm leading-6 text-[#777073] md:text-base">
+              Enter your email and password to continue planning.
+            </p>
 
-          <form onSubmit={handleSubmit} className="mt-8 space-y-5">
+            <form onSubmit={handleSubmit} className="relative mt-8 space-y-5">
             <div>
-              <label htmlFor="email" className="mb-2 block text-sm">
+              <label htmlFor="email" className="mb-2 block text-sm font-medium text-[#4a4144]">
                 Email address
               </label>
               <input
@@ -122,19 +120,19 @@ function Login() {
                 onChange={(event) => setEmail(event.target.value)}
                 required
                 placeholder="you@example.com"
-                className="w-full border border-[#e8ddda] bg-white px-4 py-3 outline-none transition focus:border-[#8b5868] focus:ring-2 focus:ring-[#8b5868]/20"
+                className="w-full rounded-lg border border-[#e8ddda] bg-white px-4 py-3.5 text-sm outline-none transition placeholder:text-[#b5aaab] focus:border-[#b77d8d] focus:ring-4 focus:ring-[#b77d8d]/10"
               />
             </div>
 
             <div>
               <div className="mb-2 flex items-center justify-between">
-                <label htmlFor="password" className="text-sm">
+                <label htmlFor="password" className="text-sm font-medium text-[#4a4144]">
                   Password
                 </label>
                 <button
                   type="button"
                   onClick={() => setShowPassword((shown) => !shown)}
-                  className="text-xs text-[#8b5868] hover:underline"
+                  className="rounded px-2 py-1 text-xs font-medium text-[#9a6574] transition hover:bg-[#f7e9ec]"
                   aria-label={showPassword ? 'Hide password' : 'Show password'}
                 >
                   {showPassword ? 'Hide' : 'Show'}
@@ -149,11 +147,11 @@ function Login() {
                 onChange={(event) => setPassword(event.target.value)}
                 required
                 placeholder="Enter your password"
-                className="w-full border border-[#e8ddda] bg-white px-4 py-3 outline-none transition focus:border-[#8b5868] focus:ring-2 focus:ring-[#8b5868]/20"
+                className="w-full rounded-lg border border-[#e8ddda] bg-white px-4 py-3.5 text-sm outline-none transition placeholder:text-[#b5aaab] focus:border-[#b77d8d] focus:ring-4 focus:ring-[#b77d8d]/10"
               />
             </div>
 
-            <label className="flex items-center gap-2 text-sm text-[#655e60]">
+            <label className="flex cursor-pointer items-center gap-2 text-sm text-[#655e60]">
               <input
                 type="checkbox"
                 name="remember"
@@ -165,7 +163,7 @@ function Login() {
             </label>
 
             {error && (
-              <p role="alert" className="border border-red-200 bg-red-50 p-3 text-sm text-red-700">
+              <p role="alert" className="rounded-xl border border-red-200 bg-red-50 p-3 text-sm text-red-700">
                 {error}
               </p>
             )}
@@ -173,11 +171,11 @@ function Login() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="w-full bg-[#343034] px-5 py-3.5 text-sm text-white transition hover:bg-[#8b5868] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8b5868] disabled:cursor-wait disabled:opacity-60"
+              className="w-full rounded-lg bg-[#343034] px-5 py-4 text-sm font-medium tracking-wide text-white shadow-[0_10px_24px_rgba(52,48,52,0.16)] transition hover:bg-[#8b5868] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8b5868] disabled:cursor-wait disabled:opacity-60"
             >
               {isSubmitting ? 'Logging in…' : 'Log in'}
             </button>
-          </form>
+            </form>
 
           {!firebaseConfigured && (
             <p className="mt-4 text-xs leading-5 text-[#777073]">
@@ -185,9 +183,14 @@ function Login() {
             </p>
           )}
 
-          <p className="mt-7 text-center text-sm text-[#777073]">
-            Need an account? We’ll add the sign-up page next.
-          </p>
+            <p className="mt-6 border-t border-[#eee5e2] pt-5 text-center text-sm text-[#777073]">
+              Don’t have an account?{' '}
+              <a href="/signup" className="font-medium text-[#8b5868] hover:underline">
+                Sign up
+              </a>
+            </p>
+
+          </div>
         </section>
       </div>
     </main>

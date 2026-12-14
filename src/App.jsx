@@ -2,6 +2,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import ProtectedRoute from './components/ProtectedRoute.jsx'
 import HomePage from './pages/HomePage.jsx'
 import Login from './pages/Login.jsx'
+import Signup from './pages/Signup.jsx'
 import PlannerHome from './pages/PlannerHome.jsx'
 import WeddingShop from './pages/WeddingShop.jsx'
 
@@ -11,6 +12,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/signup" element={<Signup />} />
         <Route path="/planner" element={<ProtectedRoute><PlannerHome /></ProtectedRoute>} />
         <Route path="/shop" element={<WeddingShop />} />
         <Route path="*" element={<Navigate to="/" replace />} />
