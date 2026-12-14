@@ -11,6 +11,8 @@ import PlannerHome from './pages/PlannerHome.jsx'
 import WeddingShop from './pages/WeddingShop.jsx'
 import PlanningTools from './continers/planningTools.jsx'
 import Dashboard from './continers/Dashbord.jsx'
+import Guests from './pages/Guests.jsx'
+import Vendors from './pages/Vendors.jsx'
 
 function SiteLayout() {
   return (
@@ -42,6 +44,8 @@ function App() {
             <Route path="/planner" element={<PlannerHome />} />
             <Route path="/planning-tools" element={<PlanningTools />} />
             <Route path="/dashboard" element={<Dashboard />} />
+             <Route path="/guests-list" element={<Guests />} />
+             <Route path="/vendors" element={<Vendors />} />
           </Route>
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />

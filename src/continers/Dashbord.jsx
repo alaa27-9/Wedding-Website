@@ -11,7 +11,7 @@ import ConciergeWisdom from '../components/ConciergeWisdom';
 
 import { getData, updateTask, addTask } from '../api';
 
-function App() {
+function Dashboard() {
   const [dashboard, setDashboard] = useState(null);
   const [summary, setSummary] = useState(null);
   const [tasks, setTasks] = useState([]);
@@ -62,9 +62,14 @@ function App() {
 
   // Change a task's completed status
   async function handleToggleTask(task) {
-    const updatedTask = { done: !task.done };
-    const savedTask = await updateTask(task.id, updatedTask);
-    setTasks(tasks.map((item) => item.id === savedTask.id ? savedTask : item));
+    try {
+      const savedTask = await updateTask(task.id, { done: !task.done });
+      setTasks((currentTasks) =>
+        currentTasks.map((item) => item.id === savedTask.id ? savedTask : item),
+      );
+    } catch {
+      setError('Could not update this dashboard task. Please try again.');
+    }
   }
 
   // Add a new task
@@ -76,8 +81,12 @@ function App() {
       assigned: 'Clara',
       done: false,
     };
-    const savedTask = await addTask(newTask);
-    setTasks([...tasks, savedTask]);
+    try {
+      const savedTask = await addTask(newTask);
+      setTasks((currentTasks) => [...currentTasks, savedTask]);
+    } catch {
+      setError('Could not add this dashboard task. Please try again.');
+    }
   }
 
   if (loading) {
@@ -89,7 +98,7 @@ function App() {
   }
 
   return (
-    <div className="planning-page">
+    <section id="dashboard" className="planning-page min-h-screen border-t border-rose-100 bg-[#fff9fb]">
       <main className="mx-auto max-w-7xl space-y-6 px-4 py-6 md:px-8 md:py-8">
         <WelcomeSection dashboard={dashboard} />
         <SummaryCards summary={summary} />
@@ -109,8 +118,8 @@ function App() {
           <div className="lg:col-span-2"><ConciergeWisdom concierge={concierge} /></div>
         </div>
       </main>
-    </div>
+    </section>
   );
 }
 
-export default App;
+export default Dashboard;
