@@ -33,10 +33,10 @@ function SearchFilters({
                     <button
                         key={item}
                         onClick={() => setCategory(item)}
-                        className={`border border-pink-900 rounded-full px-5 py-2 cursor-pointer ${
+                        className={`cursor-pointer rounded-full border border-[#c58f9e] px-5 py-2 transition ${
                             category === item
-                                ? "bg-pink-900 text-white"
-                                : "bg-white text-pink-900 hover:bg-pink-100"
+                                ? "bg-[#343034] text-white hover:bg-[#8b5868]"
+                                : "bg-white text-[#8b5868] hover:bg-[#f7e9ec]"
                         }`}
                     >
                         {item}

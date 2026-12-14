@@ -54,7 +54,7 @@ function InspirationDetails({ idea, onClose }) {
 
                     <button
                         onClick={onClose}
-                        className="bg-pink-900 text-white px-6 py-2 rounded-full mt-6 hover:bg-pink-800 cursor-pointer"
+                        className="mt-6 cursor-pointer rounded-full bg-[#343034] px-6 py-2 text-white transition hover:bg-[#8b5868]"
                     >
                         Close
                     </button>

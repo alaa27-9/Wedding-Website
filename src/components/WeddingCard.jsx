@@ -37,7 +37,7 @@ function WeddingCard({
 
                 <button
                     onClick={onReadStory}
-                    className="text-pink-900 font-semibold text-left mt-auto cursor-pointer hover:underline"
+                    className="mt-auto cursor-pointer text-left font-semibold text-[#8b5868] hover:underline"
                 >
                     Read Story →
                 </button>

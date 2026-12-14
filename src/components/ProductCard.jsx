@@ -39,7 +39,7 @@ function ProductCard({
 
                     <button
                         onClick={onViewDetails}
-                        className="border border-pink-900 text-pink-900 rounded-full px-5 py-3 hover:bg-pink-50 cursor-pointer"
+                        className="cursor-pointer rounded-full border border-[#c58f9e] px-5 py-3 text-[#8b5868] transition hover:bg-[#f7e9ec]"
                     >
                         View Details
                     </button>
@@ -47,7 +47,7 @@ function ProductCard({
                     <button
                         onClick={onAddToCart}
                         disabled={!onAddToCart}
-                        className="bg-pink-900 text-white rounded-full px-5 py-3 hover:bg-pink-800 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                        className="cursor-pointer rounded-full bg-[#343034] px-5 py-3 text-white transition hover:bg-[#8b5868] disabled:cursor-not-allowed disabled:opacity-60"
                     >
                         Add to Cart
                     </button>

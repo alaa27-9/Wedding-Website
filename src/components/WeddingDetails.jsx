@@ -19,7 +19,7 @@ function WeddingDetails({ wedding, onClose }) {
                 <button
                     onClick={onClose}
                     aria-label="Close wedding story"
-                    className="absolute top-3 right-3 bg-white rounded-full w-9 h-9 shadow-md text-xl text-pink-900"
+                    className="absolute right-3 top-3 h-9 w-9 rounded-full bg-white text-xl text-[#8b5868] shadow-md"
                 >
                     ×
                 </button>
@@ -135,7 +135,7 @@ function WeddingDetails({ wedding, onClose }) {
 
                 <button
                     onClick={onClose}
-                    className="block w-full bg-pink-900 text-white py-3 rounded-full mt-6"
+                    className="mt-6 block w-full rounded-full bg-[#343034] py-3 text-white transition hover:bg-[#8b5868]"
                 >
                     Close
                 </button>

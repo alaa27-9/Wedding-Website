@@ -31,7 +31,7 @@ function InspirationCard({
 
                 <button
                     onClick={onExplore}
-                    className="text-pink-900 hover:underline cursor-pointer mt-auto self-start"
+                    className="mt-auto cursor-pointer self-start text-[#8b5868] hover:underline"
                 >
                     Explore Idea →
                 </button>
