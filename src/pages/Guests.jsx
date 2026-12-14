@@ -7,7 +7,7 @@ import GuestForm from "../components/GuestForm";
 import GuestList from "../components/GuestList";
 import GuestInsights from "../components/GuestInsights";
 
-import { getGuests, addGuest, updateGuest, deleteGuest } from "./guestApi";
+import { getGuests, addGuest, updateGuest, deleteGuest } from "../guestApi";
 
 function Guests() {
   const [guests, setGuests] = useState([]);
@@ -17,30 +17,37 @@ function Guests() {
   const [loading, setLoading] = useState(true);
   const [errorMessage, setErrorMessage] = useState("");
 
-  // Run once when the page first opens to load guests from the API
   useEffect(() => {
-    loadGuests();
-  }, []);
+    let isActive = true;
 
-  async function loadGuests() {
-    try {
-      setLoading(true);
-      const data = await getGuests();
-      setGuests(data);
-      setErrorMessage("");
-    } catch (error) {
-      setErrorMessage("Could not connect to the API. Make sure JSON Server is running.");
-    } finally {
-      setLoading(false);
+    async function fetchGuests() {
+      try {
+        const data = await getGuests();
+        if (isActive) {
+          setGuests(data);
+          setErrorMessage("");
+        }
+      } catch {
+        if (isActive) {
+          setErrorMessage("Could not connect to the API. Make sure JSON Server is running.");
+        }
+      } finally {
+        if (isActive) setLoading(false);
+      }
     }
-  }
+
+    fetchGuests();
+    return () => {
+      isActive = false;
+    };
+  }, []);
 
   async function handleAddGuest(newGuest) {
     try {
       const savedGuest = await addGuest(newGuest);
-      setGuests([...guests, savedGuest]);
+      setGuests((currentGuests) => [...currentGuests, savedGuest]);
       setShowForm(false);
-    } catch (error) {
+    } catch {
       setErrorMessage("The guest could not be added. Please try again.");
     }
   }
@@ -55,7 +62,7 @@ function Guests() {
         return guest;
       });
       setGuests(updatedGuests);
-    } catch (error) {
+    } catch {
       setErrorMessage("Could not update this guest.");
     }
   }
@@ -68,7 +75,7 @@ function Guests() {
         await deleteGuest(id);
         const remainingGuests = guests.filter((guest) => guest.id !== id);
         setGuests(remainingGuests);
-      } catch (error) {
+    } catch {
         setErrorMessage("Could not delete this guest.");
       }
     }
@@ -102,7 +109,7 @@ function Guests() {
   // Search by guest name or email, then apply the selected RSVP filter
   const filteredGuests = guests.filter((guest) => {
     const matchesSearch =
-      guest.name.toLowerCase().includes(searchText.toLowerCase()) ||
+      String(guest.name ?? "").toLowerCase().includes(searchText.toLowerCase()) ||
       (guest.email || "").toLowerCase().includes(searchText.toLowerCase());
 
     const matchesFilter = activeFilter === "All" || guest.status === activeFilter;
@@ -111,17 +118,15 @@ function Guests() {
   });
 
   return (
-    <div className="min-h-screen">
-      <Header />
-
+    <div className="planning-page min-h-screen">
       <main className="mx-auto max-w-7xl px-5 py-9 sm:py-12">
-        <PageHeading
+        <GuestsHeading
           onAddGuest={() => setShowForm(true)}
           onExport={handleExport}
         />
 
         <div className="mt-8">
-          <SummaryCards guests={guests} />
+          <SummaryCardsGuests guests={guests} />
         </div>
 
         <section className="mt-10">
@@ -180,7 +185,7 @@ function Guests() {
               Loading guests...
             </div>
           ) : (
-            <GuestTable
+            <GuestList
               guests={filteredGuests}
               onStatusChange={handleStatusChange}
               onDelete={handleDeleteGuest}
@@ -206,8 +211,6 @@ function Guests() {
           <GuestInsights guests={guests} />
         </section>
       </main>
-
-      <Footer />
 
       {showForm && (
         <GuestForm

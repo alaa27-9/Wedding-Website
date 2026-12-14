@@ -98,11 +98,7 @@ function Dashboard() {
   }
 
   return (
-<<<<<<< HEAD
-    <div className="planning-page">
-=======
-    <section id="dashboard" className="min-h-screen border-t border-rose-100 bg-[#fff9fb]">
->>>>>>> 1212a6e5f6cb5af8971dfc60e8ed623db021db42
+    <section id="dashboard" className="planning-page min-h-screen border-t border-rose-100 bg-[#fff9fb]">
       <main className="mx-auto max-w-7xl space-y-6 px-4 py-6 md:px-8 md:py-8">
         <WelcomeSection dashboard={dashboard} />
         <SummaryCards summary={summary} />

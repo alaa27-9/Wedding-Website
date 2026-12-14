@@ -1,8 +1,5 @@
 @import "tailwindcss";
-<<<<<<< HEAD
-=======
 @config "../tailwind.config.js";
->>>>>>> 1212a6e5f6cb5af8971dfc60e8ed623db021db42
 
 @layer base {
   .planning-page {

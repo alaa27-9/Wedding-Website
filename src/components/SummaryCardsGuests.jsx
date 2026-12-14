@@ -1,4 +1,4 @@
-function SummaryCardGuests({ label, value, note, icon }) {
+function SummaryCard({ label, value, note, icon }) {
   return (
     <div className="rounded-2xl border border-rose-100 bg-white p-5 shadow-[0_5px_25px_rgba(120,70,90,0.04)]">
       <div className="flex items-center justify-between">
@@ -11,7 +11,7 @@ function SummaryCardGuests({ label, value, note, icon }) {
   );
 }
 
- function SummaryCardsGuests({ guests }) {
+function SummaryCardsGuests({ guests }) {
   const total = guests.length;
   const confirmed = guests.filter((guest) => guest.status === "Confirmed").length;
   const pending = guests.filter((guest) => guest.status === "Pending").length;

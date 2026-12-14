@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import { BrowserRouter, Navigate, Outlet, Route, Routes } from 'react-router-dom'
 import ProtectedRoute from './components/ProtectedRoute.jsx'
 import HomePage, { Header, Footer } from './pages/HomePage.jsx'
@@ -12,6 +11,7 @@ import PlannerHome from './pages/PlannerHome.jsx'
 import WeddingShop from './pages/WeddingShop.jsx'
 import PlanningTools from './continers/planningTools.jsx'
 import Dashboard from './continers/Dashbord.jsx'
+import Guests from './pages/Guests.jsx'
 
 function SiteLayout() {
   return (
@@ -21,24 +21,10 @@ function SiteLayout() {
         <Outlet />
       </div>
       <Footer />
-=======
-import PlanningTools from './continers/planningTools';
-import Dashboard from './continers/Dashbord';
-import AppHeader from './components/AppHeader';
-import AppFooter from './components/AppFooter';
-function App() {
-  return (
-    <div className="App min-h-screen bg-[#fff9fb] text-ink">
-      <AppHeader />
-      <PlanningTools />
-      <Dashboard />
-      <AppFooter />
->>>>>>> 1212a6e5f6cb5af8971dfc60e8ed623db021db42
     </div>
   )
 }
 
-<<<<<<< HEAD
 function App() {
   return (
     <BrowserRouter>
@@ -67,6 +53,3 @@ function App() {
 }
 
 export default App
-=======
-export default App;
->>>>>>> 1212a6e5f6cb5af8971dfc60e8ed623db021db42
