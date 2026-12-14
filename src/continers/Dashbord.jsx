@@ -11,7 +11,7 @@ import ConciergeWisdom from '../components/ConciergeWisdom';
 
 import { getData, updateTask, addTask } from '../api';
 
-function App() {
+function Dashboard() {
   const [dashboard, setDashboard] = useState(null);
   const [summary, setSummary] = useState(null);
   const [tasks, setTasks] = useState([]);
@@ -113,4 +113,4 @@ function App() {
   );
 }
 
-export default App;
+export default Dashboard;

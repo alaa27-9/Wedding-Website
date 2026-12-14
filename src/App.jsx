@@ -42,6 +42,7 @@ function App() {
             <Route path="/planner" element={<PlannerHome />} />
             <Route path="/planning-tools" element={<PlanningTools />} />
             <Route path="/dashboard" element={<Dashboard />} />
+             <Route path="/guests-list" element={<Guests />} />
           </Route>
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
