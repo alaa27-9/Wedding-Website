@@ -97,13 +97,13 @@ function Header() {
           </span>
         </a>
 
-        <nav className="hidden items-center gap-7 text-sm md:flex">
+        <nav className="hidden min-w-0 flex-wrap items-center justify-center gap-x-3 gap-y-1 text-[10px] md:flex xl:gap-x-4 xl:text-xs">
           <a href="#home" className="hover:text-[#8b5868]">Home</a>
           <a href="#tools" className="hover:text-[#8b5868]">Planning Tools</a>
-          <a href="#inspiration" className="hover:text-[#8b5868]">Inspiration</a>
-          <a href="/wedding-website" className="hover:text-[#8b5868]">
-            Wedding Website
-          </a>
+          <a href="/inspiration" className="hover:text-[#8b5868]">Inspiration</a>
+          <a href="/real-weddings" className="hover:text-[#8b5868]">Real Weddings</a>
+          <a href="/wedding-shop" className="hover:text-[#8b5868]">Wedding Shop</a>
+          <a href="/about-us" className="hover:text-[#8b5868]">About Us</a>
         </nav>
 
         <div className="flex items-center gap-2 text-sm">
@@ -437,9 +437,10 @@ function Footer() {
         <div>
           <h3 className="font-serif text-lg">Explore</h3>
           <div className="mt-4 grid gap-2 text-sm text-white/70">
+            <a href="/about-us" className="hover:text-white">About Us</a>
+            <a href="/inspiration" className="hover:text-white">Inspiration</a>
             <a href="/real-weddings" className="hover:text-white">Real Weddings</a>
             <a href="/wedding-shop" className="hover:text-white">Wedding Shop</a>
-            <a href="/wedding-website" className="hover:text-white">Wedding Website</a>
             <a href="/login" className="hover:text-white">Login</a>
           </div>
         </div>
