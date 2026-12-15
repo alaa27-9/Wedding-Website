@@ -32,6 +32,219 @@
       "timeline": "4–6 months before",
       "assigned": "B",
       "completed": true
+    },
+    {
+      "title": "ala",
+      "description": "New wedding planning task.",
+      "category": "Venue & Ceremony",
+      "timeline": "To be decided",
+      "dueText": "Upcoming",
+      "assigned": "C",
+      "priority": "Medium",
+      "completed": false,
+      "id": "cKFT9wAeTD0"
     }
-  ]
+  ],
+  "guests": [],
+  "vendors": [],
+  "expenses": [
+    {
+      "id": "e1",
+      "title": "Venue & garden",
+      "vendor": "Villa Ephrussi de Rothschild",
+      "category": "Venue",
+      "date": "Oct 18, 2025",
+      "amount": 18500,
+      "status": "Paid",
+      "color": "bg-rose"
+    },
+    {
+      "id": "e2",
+      "title": "Catering & fine wine",
+      "vendor": "Maison Luc Gauthier",
+      "category": "Catering",
+      "date": "Sep 28, 2025",
+      "amount": 11200,
+      "status": "Deposit paid",
+      "color": "bg-[#d9b8a7]"
+    },
+    {
+      "id": "e3",
+      "title": "Photography & cinema",
+      "vendor": "Hannah Choi Studio",
+      "category": "Photography",
+      "date": "Oct 02, 2025",
+      "amount": 4800,
+      "status": "Deposit paid",
+      "color": "bg-sage"
+    },
+    {
+      "id": "e4",
+      "title": "Floral styling",
+      "vendor": "Studio Poppy",
+      "category": "Decoration",
+      "date": "Oct 08, 2025",
+      "amount": 2450,
+      "status": "Pending",
+      "color": "bg-[#dfcfae]"
+    },
+    {
+      "id": "e5",
+      "title": "Bridal couture",
+      "vendor": "Maison Beaumont",
+      "category": "Clothing",
+      "date": "Oct 12, 2025",
+      "amount": 1500,
+      "status": "Deposit paid",
+      "color": "bg-[#c4a9b1]"
+    },
+    {
+      "title": "حوكومكو",
+      "vendor": "ييلا",
+      "category": "Venue",
+      "amount": 1500,
+      "date": "Dec 14, 2026",
+      "status": "Pending",
+      "id": "K2CnRGsRyJ8",
+      "color": "bg-rose"
+    },
+    {
+      "title": "يبابىب",
+      "vendor": "تيي",
+      "category": "Venue",
+      "amount": 1500,
+      "date": "Dec 14, 2026",
+      "status": "Pending",
+      "id": "3WklqSQfmNw",
+      "color": "bg-rose"
+    },
+    {
+      "title": "ايايبا",
+      "vendor": "بلا",
+      "category": "Venue",
+      "amount": 1500,
+      "date": "Dec 15, 2026",
+      "status": "Pending",
+      "id": "8RfLduqBBp4",
+      "color": "bg-rose"
+    },
+    {
+      "title": "الاس",
+      "vendor": "للت",
+      "category": "Venue",
+      "amount": 1500,
+      "date": "Dec 15, 2026",
+      "status": "Pending",
+      "id": "FjfBXNrpWDM",
+      "color": "bg-rose"
+    },
+    {
+      "owner": "zya1c0yeWuUXEsBEemZJ1eBFCQm1",
+      "productId": 1,
+      "title": "Royal Satin Dress",
+      "vendor": "Wedding Shop",
+      "category": "Clothing",
+      "date": "Dec 15, 2026",
+      "status": "Pending",
+      "quantity": 1,
+      "amount": 950,
+      "id": "_X_14NOzoY4"
+    },
+    {
+      "owner": "zya1c0yeWuUXEsBEemZJ1eBFCQm1",
+      "productId": 10,
+      "title": "Romantic Princess Dress",
+      "vendor": "Wedding Shop",
+      "category": "Clothing",
+      "date": "Dec 15, 2026",
+      "status": "Pending",
+      "quantity": 1,
+      "amount": 1450,
+      "id": "CtHLLGIGYZU"
+    }
+  ],
+  "checklists": [
+    {
+      "owner": "user-zya1c0yeWuUXEsBEemZJ1eBFCQm1",
+      "weddingDate": "2026-08-06",
+      "tasks": [
+        {
+          "id": 1,
+          "title": "Choose a wedding date",
+          "category": "Getting started",
+          "monthsBefore": 12,
+          "assignedTo": "You",
+          "note": "",
+          "completed": true
+        },
+        {
+          "id": 2,
+          "title": "Set your wedding budget",
+          "category": "Getting started",
+          "monthsBefore": 12,
+          "assignedTo": "You",
+          "note": "",
+          "completed": true
+        },
+        {
+          "id": 3,
+          "title": "Create your guest list",
+          "category": "Getting started",
+          "monthsBefore": 11,
+          "assignedTo": "You",
+          "note": ""
+        },
+        {
+          "id": 4,
+          "title": "Book your ceremony and reception venue",
+          "category": "Big decisions",
+          "monthsBefore": 10,
+          "assignedTo": "You",
+          "note": ""
+        },
+        {
+          "id": 5,
+          "title": "Choose your photographer",
+          "category": "Big decisions",
+          "monthsBefore": 8,
+          "assignedTo": "You",
+          "note": ""
+        },
+        {
+          "id": 6,
+          "title": "Choose your wedding outfits",
+          "category": "Big decisions",
+          "monthsBefore": 7,
+          "assignedTo": "You",
+          "note": ""
+        },
+        {
+          "id": 7,
+          "title": "Send invitations and collect RSVPs",
+          "category": "The details",
+          "monthsBefore": 3,
+          "assignedTo": "Partner",
+          "note": ""
+        },
+        {
+          "id": 8,
+          "title": "Plan flowers and decorations",
+          "category": "The details",
+          "monthsBefore": 4,
+          "assignedTo": "Partner",
+          "note": ""
+        },
+        {
+          "id": 9,
+          "title": "Confirm the menu with your venue",
+          "category": "The details",
+          "monthsBefore": 2,
+          "assignedTo": "Partner",
+          "note": ""
+        }
+      ],
+      "id": "BWoAI3E0eiw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

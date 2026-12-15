@@ -1,4 +1,7 @@
 import { useState } from "react";
+import { useLocation, useNavigate } from "react-router-dom";
+import { hasSavedSession, getSavedUser } from "../authStorage.js";
+import { addShopExpense } from "../expenseApi.js";
 import Hero from "../components/Hero.jsx";
 import ShopCategories from "../components/ShopCategories.jsx";
 import ProductCard from "../components/ProductCard.jsx";
@@ -14,6 +17,37 @@ function WeddingShop() {
     const [price, setPrice] = useState("All");
     const [selectedProduct, setSelectedProduct] = useState(null);
     const { items: products, status } = useCollection("products.json");
+
+    const navigate = useNavigate();
+    const location = useLocation();
+    const [saving, setSaving] = useState(false);
+    const [notice, setNotice] = useState(null);
+    const returnId = new URLSearchParams(location.search).get("product");
+    const activeProduct = selectedProduct || products.find(item => String(item.id) === returnId);
+
+    function closeProduct() {
+        setSelectedProduct(null);
+        if (returnId) navigate(location.pathname, { replace: true });
+    }
+
+    async function addToCart(product) {
+        if (saving) return;
+        if (!hasSavedSession() || !getSavedUser()?.uid) {
+            navigate("/login", { state: { from: location.pathname + "?product=" + product.id } });
+            return;
+        }
+        setSaving(true);
+        setNotice(null);
+        try {
+            const expense = await addShopExpense(product);
+            setNotice({ expense });
+            if (activeProduct) closeProduct();
+        } catch {
+            setNotice({ error: true });
+        } finally {
+            setSaving(false);
+        }
+    }
 
     const categories = [
         "All",
@@ -183,6 +217,7 @@ function WeddingShop() {
                                 category={product.category}
                                 description={product.description}
                                 price={product.price}
+                                onAddToCart={saving ? undefined : () => addToCart(product)}
                                 onViewDetails={() => setSelectedProduct(product)}
                             />
 
@@ -210,15 +245,27 @@ function WeddingShop() {
 
             {/* Product Details */}
 
-            {selectedProduct && (
+            {activeProduct && (
 
                 <ProductDetails
-                    product={selectedProduct}
-                    onClose={() => setSelectedProduct(null)}
+                    product={activeProduct}
+                    onClose={closeProduct}
+                    onAddToCart={saving ? undefined : () => addToCart(activeProduct)}
                 />
 
             )}
 
+            {notice && (
+                <div role="status" className="fixed bottom-5 left-1/2 z-[60] flex w-max max-w-[94vw] -translate-x-1/2 items-center gap-4 rounded-xl bg-[#343034] px-5 py-3 text-sm text-white shadow-lg">
+                    {notice.error ? "Could not save to your budget. Please try again." : (
+                        <span>
+                            {notice.expense.title} &times; {notice.expense.quantity} added to your budget.{" "}
+                            <a href="/budget-tracker#expenses" className="underline">View budget</a>
+                        </span>
+                    )}
+                    <button aria-label="Dismiss" onClick={() => setNotice(null)}>&times;</button>
+                </div>
+            )}
         </main>
     );
 }

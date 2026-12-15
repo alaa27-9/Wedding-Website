@@ -4,7 +4,7 @@ function GuestSeating({ seating }) {
 
   return (
     <section className="rounded-xl bg-white p-5 shadow-sm">
-      <div className="flex items-center justify-between"><div><h2 className="text-lg font-semibold">♧ Guest & Seating Atelier</h2><p className="text-xs text-gray-500">Dietary allocations & table arrangements</p></div><button className="text-xs text-[#8c5b6e]">Manage</button></div>
+      <div className="flex items-center justify-between"><div><h2 className="text-lg font-semibold">♧ Guest & Seating Atelier</h2><p className="text-xs text-gray-500">Dietary allocations & table arrangements</p></div><a href="/guests-list" className="text-xs text-[#8c5b6e]">Manage</a></div>
       <div className="mt-5 flex justify-between text-sm"><strong>{seating.tables} Banquet Tables</strong><span className="text-xs text-gray-500">{seating.seated} of {seating.totalGuests} Seated ({percentage}%)</span></div>
       <div className="mt-2 h-2 rounded-full bg-gray-200"><div className="h-2 rounded-full bg-[#895b6d]" style={{ width: `${percentage}%` }}></div></div>
       <p className="mt-2 rounded-lg bg-[#fff5f9] p-3 text-xs text-gray-500">Tables 1–8 fully coordinated with place cards. Tables 9–14 open.</p>

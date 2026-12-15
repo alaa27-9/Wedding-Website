@@ -145,25 +145,6 @@ function RealWeddings() {
                 tips={tips}
             />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
         </main>
     );
 }

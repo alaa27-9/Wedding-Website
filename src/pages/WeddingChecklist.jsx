@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import useChecklist from '../hooks/useChecklist.js'
+import { CalendarDays } from 'lucide-react'
 import weddingImage from '../assets/weddings/hero.jpg'
 
 const startingTasks = [
@@ -16,13 +18,20 @@ const startingTasks = [
 const filters = ['All tasks', 'To do', 'Completed']
 
 function WeddingChecklist() {
-  const [tasks, setTasks] = useState(startingTasks)
+  const { data, change, error, retry } = useChecklist(startingTasks)
   const [activeFilter, setActiveFilter] = useState('All tasks')
   const [newTask, setNewTask] = useState('')
   const [showAddTask, setShowAddTask] = useState(false)
-  const [weddingDate, setWeddingDate] = useState('')
   const [openNoteId, setOpenNoteId] = useState(null)
 
+  const warning = error && (
+    <p role="alert" className="p-4 text-center text-sm text-red-700">
+      {data ? 'Changes saved locally. Could not sync your checklist.' : 'Could not load your checklist. Start the planning server.'}
+      <button type="button" onClick={retry} className="ml-2 underline">Try again</button>
+    </p>
+  )
+  if (!data) return warning || <p className="p-4 text-center">Loading checklist...</p>
+  const { tasks, weddingDate } = data
   const completedCount = tasks.filter((task) => task.completed).length
   const progress = tasks.length ? Math.round((completedCount / tasks.length) * 100) : 0
   const visibleTasks = tasks.filter((task) => {
@@ -32,11 +41,7 @@ function WeddingChecklist() {
   })
 
   function toggleTask(taskId) {
-    setTasks((currentTasks) =>
-      currentTasks.map((task) =>
-        task.id === taskId ? { ...task, completed: !task.completed } : task,
-      ),
-    )
+    updateTask(taskId, 'completed', !tasks.find(task => task.id === taskId).completed)
   }
 
   function addTask(event) {
@@ -44,34 +49,36 @@ function WeddingChecklist() {
     const title = newTask.trim()
     if (!title) return
 
-    setTasks((currentTasks) => [
-      ...currentTasks,
+    change({ ...data, tasks: [
+      ...tasks,
       { id: Date.now(), title, category: 'My tasks', monthsBefore: 0, assignedTo: 'You', note: '' },
-    ])
+    ] })
     setNewTask('')
     setShowAddTask(false)
     setActiveFilter('All tasks')
   }
 
-  function updateTask(taskId, key, value) {
-    setTasks((currentTasks) =>
-      currentTasks.map((task) =>
+  function updateTask(taskId, key, value, date = weddingDate) {
+    change({
+      weddingDate: date,
+      tasks: tasks.map((task) =>
         task.id === taskId ? { ...task, [key]: value } : task,
       ),
-    )
+    })
   }
 
   function getTaskTiming(monthsBefore) {
     if (!weddingDate) return monthsBefore ? `${monthsBefore} months before` : 'Anytime'
     const dueDate = new Date(`${weddingDate}T12:00:00`)
-    dueDate.setMonth(dueDate.getMonth() - monthsBefore)
-    return dueDate.toLocaleDateString('en', { month: 'short', year: 'numeric' })
+    dueDate.setMonth(dueDate.getMonth() - monthsBefore, 1)
+    return dueDate.toLocaleDateString('en-US', { month: 'short', year: 'numeric' })
   }
 
   const categories = [...new Set(visibleTasks.map((task) => task.category))]
 
   return (
     <main className="min-h-screen bg-[#fffdf9] text-[#343034]">
+      {warning}
       <section className="bg-[#f7e9ec] px-5 py-10 md:px-8 md:py-14">
         <div className="mx-auto max-w-7xl">
           <div className="grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
@@ -147,17 +154,25 @@ function WeddingChecklist() {
             <label htmlFor="wedding-date" className="mt-7 block border-t border-[#eee5e2] pt-5 text-sm font-medium">
               Wedding date
             </label>
-            <input
-              id="wedding-date"
-              type="date"
-              value={weddingDate}
-              onChange={(event) => {
-                const date = event.target.value
-                setWeddingDate(date)
-                updateTask(1, 'completed', Boolean(date))
-              }}
-              className="mt-2 w-full rounded-lg border border-[#e8ddda] bg-white px-3 py-2.5 text-sm outline-none focus:border-[#b77d8d]"
-            />
+            <div lang="en-US" dir="ltr" className="relative mt-2">
+              <input
+                id="wedding-date"
+                type="date"
+                value={weddingDate}
+                onChange={(event) => {
+                  const date = event.target.value
+                  updateTask(1, 'completed', Boolean(date), date)
+                }}
+                onClick={event => event.currentTarget.showPicker?.()}
+                className="peer absolute inset-0 h-full w-full cursor-pointer rounded-lg border border-[#e8ddda] bg-white px-3 text-sm opacity-0"
+              />
+              <div aria-hidden="true" className="pointer-events-none flex items-center justify-between rounded-lg border border-[#e8ddda] bg-white px-3 py-2.5 text-sm peer-focus-visible:ring-2 peer-focus-visible:ring-[#b77d8d]">
+                <span>{weddingDate
+                  ? new Date(weddingDate + 'T12:00:00').toLocaleDateString('en-US', { dateStyle: 'long' })
+                  : 'Select wedding date'}</span>
+                <CalendarDays size={16} />
+              </div>
+            </div>
             <p className="mt-2 text-xs leading-5 text-[#777073]">
               Add your date to see when each task is recommended.
             </p>
@@ -255,11 +270,6 @@ function WeddingChecklist() {
           </div>
         </div>
       </section>
-
-      <footer className="bg-[#343034] px-6 py-8 text-center text-white">
-        <p className="font-serif text-xl">Perfect</p>
-        <p className="mt-2 text-sm text-white/75">Thoughtful plans for a day that feels like you.</p>
-      </footer>
     </main>
   )
 }

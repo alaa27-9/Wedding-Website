@@ -1,12 +1,10 @@
 import { useEffect, useState } from "react";
-import Header from "../components/Header";
-import PageHeading from "../components/PageHeading";
-import SummaryCards from "../components/SummaryCards";
+import VendorHeading from "../components/VendorHeading";
+import VendorSummaryCards from "../components/VendorSummaryCards";
 import VendorCard from "../components/VendorCard";
 import VendorForm from "../components/VendorForm";
 import ContractOverview from "../components/ContractOverview";
-import Footer from "../components/Footer";
-import { getVendors, addVendor, updateVendor, deleteVendor } from "./vendorApi";
+import { getVendors, addVendor, updateVendor, deleteVendor } from "../vendorApi";
 
 function Vendors() {
   const [vendors, setVendors] = useState([]);
@@ -25,21 +23,19 @@ function Vendors() {
 
   // Load vendors from the API when the page opens
   useEffect(() => {
+    async function loadVendors() {
+      try {
+        const data = await getVendors();
+        setVendors(data);
+        setErrorMessage("");
+      } catch {
+        setErrorMessage("Could not connect to the API. Please make sure JSON Server is running.");
+      } finally {
+        setLoading(false);
+      }
+    }
     loadVendors();
   }, []);
-
-  async function loadVendors() {
-    try {
-      setLoading(true);
-      const data = await getVendors();
-      setVendors(data);
-      setErrorMessage("");
-    } catch (error) {
-      setErrorMessage("Could not connect to the API. Please make sure JSON Server is running.");
-    } finally {
-      setLoading(false);
-    }
-  }
 
   async function handleSaveVendor(vendorData) {
     try {
@@ -60,7 +56,7 @@ function Vendors() {
       setShowForm(false);
       setVendorToEdit(null);
       setErrorMessage("");
-    } catch (error) {
+    } catch {
       setErrorMessage("Could not save vendor. Please try again.");
     }
   }
@@ -78,7 +74,7 @@ function Vendors() {
         await deleteVendor(id);
         const updatedList = vendors.filter((vendor) => vendor.id !== id);
         setVendors(updatedList);
-      } catch (error) {
+      } catch {
         setErrorMessage("Could not delete this vendor.");
       }
     }
@@ -129,10 +125,9 @@ function Vendors() {
 
   return (
     <div className="min-h-screen">
-      <Header />
 
       <main className="mx-auto max-w-7xl px-5 py-9 sm:py-12">
-        <PageHeading
+        <VendorHeading
           onAddVendor={() => {
             setVendorToEdit(null);
             setShowForm(true);
@@ -141,7 +136,7 @@ function Vendors() {
         />
 
         <div className="mt-8">
-          <SummaryCards vendors={vendors} />
+          <VendorSummaryCards vendors={vendors} />
         </div>
 
         <section className="mt-10">
@@ -228,7 +223,6 @@ function Vendors() {
         </div>
       </main>
 
-      <Footer />
 
       {showForm && (
         <VendorForm

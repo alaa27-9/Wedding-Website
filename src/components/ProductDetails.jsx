@@ -1,4 +1,4 @@
-function ProductDetails({ product, onClose }) {
+function ProductDetails({ product, onClose, onAddToCart }) {
 
     return (
         <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4">
@@ -77,8 +77,9 @@ function ProductDetails({ product, onClose }) {
                     </button>
 
                     <button
-                        disabled
-                        className="flex-1 cursor-not-allowed rounded-full bg-[#343034] px-6 py-3 text-white opacity-60"
+                        onClick={onAddToCart}
+                        disabled={!onAddToCart}
+                        className="flex-1 cursor-pointer rounded-full bg-[#343034] px-6 py-3 text-white hover:bg-[#8b5868] disabled:cursor-not-allowed disabled:opacity-60"
                     >
                         Add to Cart
                     </button>

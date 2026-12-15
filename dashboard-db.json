@@ -35,6 +35,14 @@
       "due": "Next week",
       "assigned": "P",
       "done": true
+    },
+    {
+      "title": "nn",
+      "description": "New planning task",
+      "due": "Date to be decided",
+      "assigned": "Clara",
+      "done": false,
+      "id": "p9ObawH3xvI"
     }
   ],
   "seating": {
@@ -42,27 +50,78 @@
     "seated": 110,
     "totalGuests": 145,
     "dietary": [
-      { "name": "Vegetarian", "count": 8 },
-      { "name": "Gluten free", "count": 4 }
+      {
+        "name": "Vegetarian",
+        "count": 8
+      },
+      {
+        "name": "Gluten free",
+        "count": 4
+      }
     ]
   },
   "budgetItems": [
-    { "name": "Venue & Catering", "spent": 18500, "total": 25000, "note": "Deposit paid" },
-    { "name": "Photography", "spent": 3200, "total": 5000, "note": "Contract confirmed" },
-    { "name": "Flowers & Decor", "spent": 1800, "total": 4000, "note": "Final choices pending" }
+    {
+      "name": "Venue & Catering",
+      "spent": 18500,
+      "total": 25000,
+      "note": "Deposit paid",
+      "id": "8X9mvvfsS6s"
+    },
+    {
+      "name": "Photography",
+      "spent": 3200,
+      "total": 5000,
+      "note": "Contract confirmed",
+      "id": "QexbFWLTh2g"
+    },
+    {
+      "name": "Flowers & Decor",
+      "spent": 1800,
+      "total": 4000,
+      "note": "Final choices pending",
+      "id": "HA10ssU9X40"
+    }
   ],
   "vendors": [
-    { "id": "1", "initials": "MF", "name": "Mia Flowers", "role": "Florist", "status": "Confirmed" },
-    { "id": "2", "initials": "JP", "name": "Jordan Photo", "role": "Photographer", "status": "Awaiting reply" }
+    {
+      "id": "1",
+      "initials": "MF",
+      "name": "Mia Flowers",
+      "role": "Florist",
+      "status": "Confirmed"
+    },
+    {
+      "id": "2",
+      "initials": "JP",
+      "name": "Jordan Photo",
+      "role": "Photographer",
+      "status": "Awaiting reply"
+    }
   ],
   "milestones": [
-    { "id": "1", "title": "Confirm guest count", "date": "June 10", "description": "Send the final count to the venue.", "time": "10:00 AM", "place": "Online" },
-    { "id": "2", "title": "Floral consultation", "date": "June 18", "description": "Review bouquets and table arrangements.", "time": "2:00 PM", "place": "Flower studio" }
+    {
+      "id": "1",
+      "title": "Confirm guest count",
+      "date": "June 10",
+      "description": "Send the final count to the venue.",
+      "time": "10:00 AM",
+      "place": "Online"
+    },
+    {
+      "id": "2",
+      "title": "Floral consultation",
+      "date": "June 18",
+      "description": "Review bouquets and table arrangements.",
+      "time": "2:00 PM",
+      "place": "Flower studio"
+    }
   ],
   "concierge": {
     "title": "A note for your planning week",
     "message": "Confirm the guest count before finalizing the seating plan.",
     "author": "Planning Team",
     "role": "Wedding support"
-  }
+  },
+  "$schema": "./node_modules/json-server/schema.json"
 }

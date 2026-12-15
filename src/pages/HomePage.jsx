@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { ShoppingCart } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 import { signOut } from 'firebase/auth'
 import { auth } from '../firebase.js'
@@ -17,21 +18,21 @@ const tools = [
     title: 'Guest List & RSVPs',
     text: 'Bring your guests, invitations, and responses together in one place.',
     label: 'GUESTS & RSVP',
-    link: '/dashboard#guest-list',
+    link: '/guests-list',
   },
   {
     number: '03',
     title: 'Budget Tracker',
     text: 'See your spending clearly and keep your plans within your budget.',
     label: 'BUDGET PLANNING',
-    link: '/dashboard#budget-tracker',
+    link: '/budget-tracker',
   },
   {
     number: '04',
     title: 'Vendor Concierge',
     text: 'Explore photographers, venues, florists, and other wedding vendors.',
     label: 'CURATED VENDORS',
-    link: '/dashboard#vendors',
+    link: '/vendors',
   },
 ]
 
@@ -117,7 +118,7 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-20 border-b border-[#eee5e2] bg-[#fffdf9]/95">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-6 py-4">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-3 py-4 sm:gap-5 sm:px-6">
         <a href="/#home" className="font-serif text-2xl text-[#8b5868]">
           Perfect
           <span className="ml-2 block font-sans text-[9px] tracking-[0.3em] text-[#777073]">
@@ -135,32 +136,40 @@ export function Header() {
           <a href="/about-us" className="hover:text-[#8b5868]">About Us</a>
         </nav>
 
-        <div className="flex items-center gap-2 text-sm">
+        <div className="flex shrink-0 items-center gap-1 whitespace-nowrap text-sm sm:gap-2">
+          <a
+            href="/budget-tracker?cart=1#expenses"
+            aria-label="Shopping cart"
+            title="Shopping cart"
+            className="grid size-9 place-items-center rounded-full text-[#343034] transition hover:bg-[#f7e9ec] hover:text-[#8b5868]"
+          >
+            <ShoppingCart size={20} strokeWidth={1.75} />
+          </a>
           {signedInUser ? (
             <>
-              <span
-                aria-label={`Logged in${signedInUser.displayName ? ` as ${signedInUser.displayName}` : ''}`}
+              <a href="/dashboard"
+                aria-label={`Dashboard - logged in${signedInUser.displayName ? ` as ${signedInUser.displayName}` : ''}`}
                 title={signedInUser.displayName || signedInUser.email || 'Logged in'}
                 className="flex h-9 w-9 items-center justify-center rounded-full bg-[#f1dce0] font-semibold text-[#8b5868]"
               >
                 {accountInitial}
-              </span>
+              </a>
               <button
                 type="button"
                 onClick={handleLogout}
-                className="rounded-full bg-[#343034] px-5 py-2.5 text-white transition hover:bg-[#8b5868]"
+                className="rounded-full bg-[#343034] px-3 py-2.5 text-white transition hover:bg-[#8b5868] sm:px-5"
               >
                 Log out
               </button>
             </>
           ) : (
             <>
-              <a href="/login" className="rounded-full px-4 py-2 hover:text-[#8b5868]">
+              <a href="/login" className="rounded-full px-2 py-2 sm:px-4 hover:text-[#8b5868]">
                 Login
               </a>
               <a
                 href="/signup"
-                className="rounded-full bg-[#343034] px-5 py-2.5 text-white transition hover:bg-[#8b5868]"
+                className="rounded-full bg-[#343034] px-3 py-2.5 text-white transition hover:bg-[#8b5868] sm:px-5"
               >
                 Sign Up
               </a>
@@ -214,7 +223,7 @@ function PlannerPreview() {
       </div>
 
       <a
-        href="/checklist"
+        href="/dashboard"
         className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#343034] px-5 py-3 text-sm text-white hover:bg-[#8b5868]"
       >
         Open your planner <span>→</span>
@@ -478,9 +487,9 @@ export function Footer() {
           <h3 className="font-serif text-lg">Planning Suite</h3>
           <div className="mt-4 grid gap-2 text-sm text-white/70">
             <a href="/checklist" className="hover:text-white">Wedding Checklist</a>
-            <a href="/dashboard#guest-list" className="hover:text-white">Guest List</a>
-            <a href="/dashboard#budget-tracker" className="hover:text-white">Budget Tracker</a>
-            <a href="/dashboard#vendors" className="hover:text-white">Vendors</a>
+            <a href="/guests-list" className="hover:text-white">Guest List</a>
+            <a href="/budget-tracker" className="hover:text-white">Budget Tracker</a>
+            <a href="/vendors" className="hover:text-white">Vendors</a>
           </div>
         </div>
 

@@ -17,18 +17,18 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ## Run the project
 
-Install dependencies once with `npm install`. Then open three terminals in the project folder and run:
-
-```sh
-npm run server:dashboard
-```
-
-```sh
-npm run server:planning
-```
+Install dependencies with `npm install`, then start all three services in one terminal.
 
 ```sh
 npm run dev
 ```
 
-Open the local Vite address shown in the terminal. Dashboard data is stored in `dashboard-db.json`, and planning tasks are stored in `planning-db.json`.
+Open the Vite URL printed in the terminal. Press Ctrl+C to stop the services started by this command.
+
+| Service | Default port | Individual command | Data |
+| --- | --- | --- | --- |
+| Vite | 5173 | `npm run dev:web` | |
+| Dashboard | 3000 | `npm run server:dashboard` | `dashboard-db.json` |
+| Planning | 3001 | `npm run server:planning` | `planning-db.json` |
+
+If you previously started services separately, stop those copies before switching to the combined command.

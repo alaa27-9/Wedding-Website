@@ -14,7 +14,7 @@ import { useState } from 'react';
     <section id="tasks" className="rounded-xl bg-white p-5 shadow-sm">
       <div className="mb-4 flex items-center justify-between gap-2">
         <div><h2 className="text-lg font-semibold">☷ Priority Atelier Tasks</h2><p className="text-xs text-gray-500">High-importance items for Clara & Julian this week</p></div>
-        <a href="#tasks" className="text-xs text-[#8c5b6e]">View All ({tasks.length}) →</a>
+        <a href="/planning-tools" className="text-xs text-[#8c5b6e]">View All ({tasks.length}) →</a>
       </div>
       <div className="space-y-3">
         {tasks.map((task) => (

@@ -24,7 +24,7 @@ function PlannerHome() {
         </p>
         <h1 className="mt-4 font-serif text-4xl">You’re logged in</h1>
         <p className="mt-4 text-[#777073]">
-          {user?.email || 'Welcome back.'} Your private planning pages will appear here.
+          {user?.email || 'Welcome back.'} <a href="/dashboard" className="underline">Open your dashboard</a>
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <a

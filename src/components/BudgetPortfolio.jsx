@@ -5,7 +5,7 @@ function money(value) {
  function BudgetPortfolio({ items }) {
   return (
     <section className="rounded-xl bg-white p-5 shadow-sm">
-      <div className="mb-5 flex items-center justify-between"><div><h2 className="text-lg font-semibold">▥ Budget Expenditure Portfolio</h2><p className="text-xs text-gray-500">Allocated categories vs committed deposits</p></div><button className="text-xs text-[#8c5b6e]">Open Ledger</button></div>
+      <div className="mb-5 flex items-center justify-between"><div><h2 className="text-lg font-semibold">▥ Budget Expenditure Portfolio</h2><p className="text-xs text-gray-500">Allocated categories vs committed deposits</p></div><a href="/budget-tracker" className="text-xs text-[#8c5b6e]">Open Ledger</a></div>
       <div className="space-y-4">
         {items.map((item) => {
           const percent = Math.min((item.spent / item.total) * 100, 100);

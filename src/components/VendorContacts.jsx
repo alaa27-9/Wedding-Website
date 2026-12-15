@@ -1,7 +1,7 @@
  function VendorContacts({ vendors }) {
   return (
     <section id="vendors" className="rounded-xl bg-white p-5 shadow-sm">
-      <div className="mb-4 flex items-center justify-between"><div><h2 className="text-lg font-semibold">▣ Vendor Key Contacts</h2><p className="text-xs text-gray-500">Instant concierge connection</p></div><button className="text-xs text-[#8c5b6e]">Directory (9)</button></div>
+      <div className="mb-4 flex items-center justify-between"><div><h2 className="text-lg font-semibold">▣ Vendor Key Contacts</h2><p className="text-xs text-gray-500">Instant concierge connection</p></div><a href="/vendors" className="text-xs text-[#8c5b6e]">Directory (9)</a></div>
       <div className="space-y-3">
         {vendors.map((vendor) => <article key={vendor.id} className="flex items-center gap-3 rounded-lg bg-[#fff5f9] p-3">
           <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#e7d2dc] text-xs font-semibold text-[#795564]">{vendor.initials}</div>
